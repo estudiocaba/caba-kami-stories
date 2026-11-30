@@ -1,0 +1,130 @@
+{
+  "pieza": "El otoño 2026 en cifras",
+  "fecha": "2026-12-07",
+  "plantilla": "lista",
+  "pilar": "datos",
+  "portada": {
+    "etiqueta": "TEMPORADA DE OTOÑO 2026",
+    "banda": "DATOS Y RANKINGS",
+    "sobretitulo": "VOTOS, NOTAS Y VISUALIZACIONES",
+    "titulo": [
+      "El otoño",
+      "en *cifras*"
+    ],
+    "bajada": "lo que dicen los números (y lo que decimos nosotras)"
+  },
+  "portadaDe": 1,
+  "items": [
+    {
+      "nombre": "Seitokai ni mo Ana wa Aru!",
+      "subtitulo": "EVEN THE STUDENT COUNCIL HAS ITS HOLES! · OCEANVEIL",
+      "anime": {
+        "busqueda": "Seitokai ni mo Ana wa Aru",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "ANIME CORNER",
+          "Nº 1 en 3 de 8 semanas"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "Una comedia de instituto por delante de JoJo y de la boticaria. <b>El otoño tiene humor.</b>",
+      "fuente": "FUENTE: ANIME CORNER (SEMANAS 1-8) · ANILIST"
+    },
+    {
+      "nombre": "Steel Ball Run",
+      "subtitulo": "JOJO'S BIZARRE ADVENTURE · NETFLIX",
+      "anime": {
+        "busqueda": "Steel Ball Run",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "ANIME CORNER",
+          "Nº 1 en las semanas 5 y 6"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "Una carrera a caballo de costa a costa. <b>Y Gyro, que también cuenta.</b>",
+      "fuente": "FUENTE: ANIME CORNER · ANILIST"
+    },
+    {
+      "nombre": "Firefly Wedding",
+      "subtitulo": "HOTARU NO YOMEIRI · CRUNCHYROLL",
+      "anime": {
+        "busqueda": "Hotaru no Yomeiri",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "ANIME CORNER",
+          "Nº 1 en la semana 7"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "Una noble y un asesino a sueldo en la misma boda. <b>Qué podría salir mal.</b>",
+      "fuente": "FUENTE: ANIME CORNER · ANILIST"
+    },
+    {
+      "nombre": "Los diarios de la boticaria",
+      "subtitulo": "KUSURIYA NO HITORIGOTO · T3 · CRUNCHYROLL",
+      "anime": {
+        "busqueda": "Kusuriya no Hitorigoto",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "ANITRENDZ",
+          "Nº 2 en la semana 8"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "Primera parte en otoño, la segunda en abril. <b>Jinshi, paciencia.</b>",
+      "fuente": "FUENTE: ANITRENDZ (29/11) · CRUNCHYROLL · ANILIST"
+    },
+    {
+      "nombre": "Dragon Ball Super: Beerus",
+      "subtitulo": "EL MÁS CRITICADO · CRUNCHYROLL Y NETFLIX",
+      "anime": {
+        "busqueda": "Dragon Ball Super: Beerus",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NETFLIX",
+          "2,2 millones de visualizaciones en una semana"
+        ],
+        [
+          "TOP GLOBAL",
+          "Nº 9 en series de habla no inglesa",
+          "vino-vivo"
+        ]
+      ],
+      "comentario": "Los fans echaron de menos el baile de Vegeta. <b>Y lo vieron igual.</b>",
+      "fuente": "FUENTE: NETFLIX TUDUM (19-25 OCT.) VÍA LEVELUP"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿JoJo o",
+      "la boticaria?"
+    ],
+    "texto": "Guárdalo: el 18 de diciembre llegan los 10 animes mejor puntuados del año."
+  },
+  "copy": "El otoño 2026 en cifras 🌙\n\nCinco animes y lo que dicen los números:\n· Seitokai ni mo Ana wa Aru!: nº 1 en 3 de las 8 encuestas semanales de Anime Corner. Una comedia de instituto. Por delante de JoJo.\n· Steel Ball Run: nº 1 en las semanas 5 y 6 (Netflix).\n· Firefly Wedding: nº 1 en la semana 7 (Crunchyroll).\n· Los diarios de la boticaria T3: nº 2 de AniTrendz en la semana 8 (Crunchyroll). La segunda parte, en abril.\n· Dragon Ball Super: Beerus: los fans se quejaron del montaje y aun así sumó 2,2 millones de visualizaciones en Netflix del 19 al 25 de octubre (está en Crunchyroll y Netflix).\n\n¿JoJo o la boticaria? Solo vale una.",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #animerecomendaciones #animefan #rankinganime #steelballrun #kusuriyanohitorigoto #dragonballsuper",
+  "alt": "Carrusel de siete diapositivas en negro, gris humo y vino sobre la temporada de otoño de 2026 en cifras: Seitokai ni mo Ana wa Aru!, Steel Ball Run, Firefly Wedding, Los diarios de la boticaria y Dragon Ball Super: Beerus, cada uno con su póster en un arco gótico, su puesto en encuestas o en Netflix y su nota de AniList."
+}
