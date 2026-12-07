@@ -1,0 +1,185 @@
+{
+  "pieza": "Top husbandos de 2026 según los datos",
+  "fecha": "2026-12-14",
+  "plantilla": "lista",
+  "pilar": "husbandos",
+  "portada": {
+    "etiqueta": "HUSBANDOS 2D",
+    "banda": "BORRADOR",
+    "sobretitulo": "BORRADOR",
+    "titulo": [
+      "Borrador",
+      "de datos"
+    ],
+    "bajada": "borrador"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Jinshi",
+      "subtitulo": "KUSURIYA NO HITORIGOTO",
+      "personaje": "Jinshi",
+      "animeDelPersonaje": "Kusuriya no Hitorigoto",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Himmel",
+      "subtitulo": "SOUSOU NO FRIEREN",
+      "personaje": "Himmel",
+      "animeDelPersonaje": "Sousou no Frieren",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Stark",
+      "subtitulo": "SOUSOU NO FRIEREN",
+      "personaje": "Stark",
+      "animeDelPersonaje": "Sousou no Frieren",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Satoru Gojo",
+      "subtitulo": "JUJUTSU KAISEN",
+      "personaje": "Satoru Gojo",
+      "animeDelPersonaje": "Jujutsu Kaisen",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Megumi Fushiguro",
+      "subtitulo": "JUJUTSU KAISEN",
+      "personaje": "Megumi Fushiguro",
+      "animeDelPersonaje": "Jujutsu Kaisen",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Gyro Zeppeli",
+      "subtitulo": "STEEL BALL RUN",
+      "personaje": "Gyro Zeppeli",
+      "animeDelPersonaje": "Steel Ball Run",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Taiki Inomata",
+      "subtitulo": "AO NO HAKO",
+      "personaje": "Taiki Inomata",
+      "animeDelPersonaje": "Ao no Hako",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Aquamarine Hoshino",
+      "subtitulo": "OSHI NO KO",
+      "personaje": "Aquamarine Hoshino",
+      "animeDelPersonaje": "Oshi no Ko",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Gabimaru",
+      "subtitulo": "JIGOKURAKU",
+      "personaje": "Gabimaru",
+      "animeDelPersonaje": "Jigokuraku",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Qifrey",
+      "subtitulo": "TONGARI BOUSHI NO ATELIER",
+      "personaje": "Qifrey",
+      "animeDelPersonaje": "Tongari Boushi no Atelier",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Johnny Joestar",
+      "subtitulo": "STEEL BALL RUN",
+      "personaje": "Johnny Joestar",
+      "animeDelPersonaje": "Steel Ball Run",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    },
+    {
+      "nombre": "Yuta Okkotsu",
+      "subtitulo": "JUJUTSU KAISEN",
+      "personaje": "Yuta Okkotsu",
+      "animeDelPersonaje": "Jujutsu Kaisen",
+      "filas": [
+        [
+          "FAVORITOS",
+          "x"
+        ]
+      ],
+      "comentario": "x"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿A",
+      "o B?"
+    ],
+    "texto": "x"
+  },
+  "copy": "x",
+  "hashtags": "x",
+  "alt": "x"
+}

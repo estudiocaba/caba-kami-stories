@@ -1,0 +1,134 @@
+{
+  "pieza": "Lo que dejó el 32 Manga Barcelona",
+  "fecha": "2026-12-10",
+  "plantilla": "lista",
+  "pilar": "actualidad",
+  "portada": {
+    "etiqueta": "5-8 DIC · FIRA GRAN VIA",
+    "banda": "ACTUALIDAD",
+    "sobretitulo": "32 MANGA BARCELONA",
+    "titulo": [
+      "Lo que dejó",
+      "el *Manga* Barcelona"
+    ],
+    "bajada": "lo importante, sin hacer cola"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Frieren",
+      "subtitulo": "SOUSOU NO FRIEREN · CRUNCHYROLL",
+      "anime": {
+        "busqueda": "Sousou no Frieren"
+      },
+      "filas": [
+        [
+          "EN EL SALÓN",
+          "Su director y su productor"
+        ],
+        [
+          "TEMPORADA 3",
+          "Octubre de 2027"
+        ]
+      ],
+      "comentario": "Vinieron Keiichiro Saito, director de la T1, y Yuichiro Fukushi, de Madhouse. <b>La espera sigue siendo de elfa.</b>",
+      "fuente": "FUENTE: MANGA BARCELONA · AKIHABARA STATION"
+    },
+    {
+      "nombre": "Los diarios de la boticaria",
+      "subtitulo": "KUSURIYA NO HITORIGOTO · CRUNCHYROLL",
+      "anime": {
+        "busqueda": "Kusuriya no Hitorigoto"
+      },
+      "filas": [
+        [
+          "INVITADA",
+          "Hyuganatsu, autora de las novelas"
+        ],
+        [
+          "SELECTA VISIÓN",
+          "Licencia la temporada 1"
+        ]
+      ],
+      "comentario": "La autora firmando en Barcelona y la T1 con licencia nueva. <b>Jinshi, por desgracia, no vino.</b>",
+      "fuente": "FUENTE: ARA · AKIHABARA STATION"
+    },
+    {
+      "nombre": "Ulises 31",
+      "subtitulo": "UCHUU DENSETSU ULYSSES 31 · 1981",
+      "anime": {
+        "busqueda": "Uchuu Densetsu Ulysses 31"
+      },
+      "filas": [
+        [
+          "SELECTA VISIÓN",
+          "Nueva licencia"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "Ulises perdido en el espacio, con Nono de copiloto. <b>Tu infancia acaba de llamar.</b>",
+      "fuente": "FUENTE: AKIHABARA STATION · ANILIST"
+    },
+    {
+      "nombre": "Junji Ito",
+      "subtitulo": "INVITADO ESTRELLA · UZUMAKI",
+      "anime": {
+        "busqueda": "Uzumaki",
+        "anio": 2024
+      },
+      "filas": [
+        [
+          "EN EL SALÓN",
+          "Masterclass y firmas"
+        ],
+        [
+          "EL CARTEL",
+          "Lo dibujó él, en el Park Güell"
+        ]
+      ],
+      "comentario": "El maestro del terror dibujando Barcelona. <b>Gaudí con espirales, como tenía que ser.</b>",
+      "fuente": "FUENTE: ARA · CATALAN NEWS"
+    },
+    {
+      "nombre": "Death Note",
+      "subtitulo": "20 AÑOS DEL ANIME",
+      "anime": {
+        "busqueda": "Death Note"
+      },
+      "filas": [
+        [
+          "EN DIRECTO",
+          "NIGHTMARE, dos conciertos"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "La banda del opening, en Barcelona. <b>Sí, te lo sabes entero.</b>",
+      "fuente": "FUENTE: ARA · ANILIST"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Ulises 31",
+      "o Jinshi?"
+    ],
+    "texto": "Si fuiste, cuéntanos qué te trajiste. Si no, ya tienes lo importante."
+  },
+  "copy": "Lo que dejó el 32 Manga Barcelona 🌙\n\nDel 5 al 8 de diciembre en Fira Gran Via, con más de 300 expositores y las entradas del fin de semana y del lunes agotadas. Lo que nos llevamos:\n· Frieren: vinieron Keiichiro Saito (director de la T1) y Yuichiro Fukushi (productor de Madhouse). La T3 está anunciada para octubre de 2027.\n· Los diarios de la boticaria: Hyuganatsu, autora de las novelas, firmó en el salón, y Selecta Visión licencia la temporada 1.\n· Ulises 31: vuelve, también con Selecta Visión. Es de 1981. Sí, ya pasaron 45 años.\n· Junji Ito: invitado estrella y autor del cartel.\n· Death Note: 20 años del anime, celebrados con dos conciertos de NIGHTMARE.\n\n¿Ulises 31 o Jinshi? Solo vale uno.",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #mangabarcelona #animefan #noticiasanime #frieren #kusuriyanohitorigoto #ulises31 #junjiito",
+  "fuentes": [
+    "Fechas, Fira Gran Via, más de 300 expositores y entradas agotadas: La Ciutat (https://laciutat.cat/es/laciutatdebarcelona/manga-barcelona-abre-puertas-con-mas-300-expositores-objetivo-superar-167000-visitantes_907069_102.html)",
+    "Keiichiro Saito y Yuichiro Fukushi invitados: Manga Barcelona (https://www.manga-barcelona.com/es/noticias.cfm/id/42929/keiichiro-saito-y-yuichiro-fukushi-invitados-32-manga-barcelona.htm)",
+    "Frieren T3 en octubre de 2027: Akihabara Station, 3/12/2026 (https://www.akibastation.es/2026/12/frieren-beyond-journeys-end-regresa-en.html)",
+    "Licencias de Selecta Visión (Ulises 31, Los diarios de la boticaria T1): Akihabara Station (https://www.akibastation.es/2026/12/nuevas-licencias-de-anime-de-selecta.html)",
+    "Hyuganatsu, Junji Ito (masterclass y firmas), NIGHTMARE y 20 años de Death Note: Ara, 4/12/2026 (https://en.ara.cat/culture/the-10-must-sees-of-manga-barcelona-2026_1_5933676.html)",
+    "Cartel de Junji Ito en el Park Güell: Catalan News (https://www.catalannews.com/culture/item/junji-ito-creates-manga-barcelona-poster-with-popular-characters-in-park-guell)",
+    "Notas: AniList al generar"
+  ],
+  "alt": "Carrusel de siete diapositivas en negro, gris humo y vino sobre lo que dejó el 32 Manga Barcelona: Frieren, Los diarios de la boticaria, Ulises 31, Junji Ito y Death Note, cada uno con su póster en un arco gótico y lo que pasó en el salón."
+}

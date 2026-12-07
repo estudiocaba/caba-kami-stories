@@ -1,0 +1,56 @@
+{
+  "pieza": "Jump Festa en 30 segundos",
+  "fecha": "2026-12-13",
+  "plantilla": "lista",
+  "etiqueta": "JUMP FESTA 2027 · 19-20 DIC",
+  "titulo": [
+    "Jump Festa",
+    "en 30 segundos"
+  ],
+  "subtitulo": "a qué hora mirar los anuncios",
+  "items": [
+    {
+      "etiqueta": "SÁBADO 19",
+      "nombre": "Sakamoto Days",
+      "anime": {
+        "busqueda": "Sakamoto Days"
+      },
+      "dato": "06:40 HORA PENINSULAR",
+      "subtitulo": "Viernes 23:40 en México y 02:40 en Buenos Aires."
+    },
+    {
+      "etiqueta": "SÁBADO 19",
+      "nombre": "Jujutsu Kaisen",
+      "anime": {
+        "busqueda": "Jujutsu Kaisen"
+      },
+      "dato": "07:25 HORA PENINSULAR",
+      "subtitulo": "00:25 en México, 03:25 en Buenos Aires. Gojo lo vale."
+    },
+    {
+      "etiqueta": "DOMINGO 20",
+      "nombre": "One Piece",
+      "anime": {
+        "busqueda": "One Piece"
+      },
+      "dato": "08:45 HORA PENINSULAR",
+      "subtitulo": "01:45 en México, 04:45 en Buenos Aires. Cierra el finde."
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Madrugas o",
+      "lo ves luego?"
+    ],
+    "cta": "GUÁRDALO PARA EL 19"
+  },
+  "musica": "niebla",
+  "copy": "Jump Festa 2027 en 30 segundos 🌙\n\nEl 19 y 20 de diciembre Shueisha sube sus series al Jump Super Stage, en Makuhari Messe (Japón). Las horas para pillar los anuncios:\n· Sakamoto Days: sábado 19 a las 06:40 en España (viernes 18 a las 23:40 en México; sábado a las 02:40 en Buenos Aires).\n· Jujutsu Kaisen: sábado 19 a las 07:25 en España (00:25 en México; 03:25 en Buenos Aires).\n· One Piece: domingo 20 a las 08:45 en España (01:45 en México; 04:45 en Buenos Aires). Cierra el escenario.\n\nEl horario oficial está en hora de Japón; el cambio de hora lo hicimos nosotras.\n\n¿Madrugas o lo ves luego en resumen?",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #jumpfesta #jumpfesta2027 #noticiasanime #animereels #sakamotodays #jujutsukaisen #onepiece",
+  "fuentes": [
+    "Horario del Jump Super Stage en hora de Japón (Sakamoto Days 14:40, Jujutsu Kaisen 15:25 el 19/12; One Piece 16:45 el 20/12): Anime TV JP (https://animetv-jp.net/jump-festa-2027-unveils-jump-super-stage-jump-studio-schedule/)",
+    "Mismas horas en España peninsular (06:40, 07:25 y 08:45): Otaku Bunker (https://www.otakubunker.es/blog/jump-festa-2027-horarios-espana)",
+    "México (UTC-6) y Buenos Aires (UTC-3): conversión propia desde la hora de Japón (UTC+9)"
+  ],
+  "alt": "Reel vertical en negro, gris humo y vino con los horarios de la Jump Festa 2027: Sakamoto Days y Jujutsu Kaisen el sábado 19 y One Piece el domingo 20, con sus pósters en un arco gótico y la hora en España, México y Buenos Aires."
+}
