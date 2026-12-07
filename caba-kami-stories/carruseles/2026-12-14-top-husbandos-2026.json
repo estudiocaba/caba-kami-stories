@@ -1,0 +1,144 @@
+{
+  "pieza": "Top husbandos de 2026 según los datos",
+  "fecha": "2026-12-14",
+  "plantilla": "lista",
+  "pilar": "husbandos",
+  "portada": {
+    "etiqueta": "HUSBANDOS 2D · 2026",
+    "banda": "ALERTA HUSBANDO",
+    "sobretitulo": "FAVORITOS EN ANILIST",
+    "titulo": [
+      "Los husbandos",
+      "de *2026*"
+    ],
+    "bajada": "uno por serie, o Jujutsu Kaisen se quedaba el podio"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Gojo Satoru",
+      "subtitulo": "JUJUTSU KAISEN",
+      "personaje": "Satoru Gojo",
+      "animeDelPersonaje": "Jujutsu Kaisen",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "39.389"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Temporada 3 · Crunchyroll"
+        ]
+      ],
+      "comentario": "Casi cuatro veces los favoritos del segundo. <b>Ni hubo carrera.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    },
+    {
+      "nombre": "Gyro Zeppeli",
+      "subtitulo": "STEEL BALL RUN · JOJO",
+      "personaje": "Gyro Zeppeli",
+      "animeDelPersonaje": "Steel Ball Run",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "10.507"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Steel Ball Run · Netflix"
+        ]
+      ],
+      "comentario": "Vaquero, médico y con dientes de oro grabados. <b>Nadie lo pidió. Todas lo aceptamos.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    },
+    {
+      "nombre": "Stark",
+      "subtitulo": "FRIEREN",
+      "personaje": "Stark",
+      "animeDelPersonaje": "Sousou no Frieren",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "6.120"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Temporada 2 · Crunchyroll"
+        ]
+      ],
+      "comentario": "Lo hace todo temblando de miedo. <b>Y lo hace todo.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    },
+    {
+      "nombre": "Aqua Hoshino",
+      "subtitulo": "OSHI NO KO",
+      "personaje": "Aquamarine Hoshino",
+      "animeDelPersonaje": "Oshi no Ko",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "5.750"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Temporada 3 · invierno 2026"
+        ]
+      ],
+      "comentario": "Ojos con estrella y un plan de venganza. <b>Terapia, Aqua. Terapia.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    },
+    {
+      "nombre": "Gabimaru",
+      "subtitulo": "JIGOKURAKU · HELL'S PARADISE",
+      "personaje": "Gabimaru",
+      "animeDelPersonaje": "Jigokuraku",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "5.496"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Temporada 2 · invierno 2026"
+        ]
+      ],
+      "comentario": "Ninja casi inmortal que solo quiere volver con su mujer. <b>Green flag con ropa de reo.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    },
+    {
+      "nombre": "Jinshi",
+      "subtitulo": "LOS DIARIOS DE LA BOTICARIA",
+      "personaje": "Jinshi",
+      "animeDelPersonaje": "Kusuriya no Hitorigoto",
+      "filas": [
+        [
+          "FAVORITOS ANILIST",
+          "4.877"
+        ],
+        [
+          "SU SERIE EN 2026",
+          "Temporada 3 · Crunchyroll"
+        ]
+      ],
+      "comentario": "Sexto. Sí, sexto. <b>Nos duele más a nosotras que a él.</b>",
+      "fuente": "FUENTE: ANILIST (FAVORITOS A 7/12/2026)"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Gojo o",
+      "Gyro?"
+    ],
+    "texto": "Si tu husbando no está, su anime no se emitió en 2026. O le faltan favoritos."
+  },
+  "copy": "Los husbandos de 2026, según los datos 🌙\n\nContamos los favoritos que tienen en AniList los husbandos de las series que se emitieron este año. Uno por serie: si no, Jujutsu Kaisen se quedaba con el podio entero (Megumi tiene 17.438 y Yuta, 11.753).\n\n1. Gojo Satoru (Jujutsu Kaisen): 39.389\n2. Gyro Zeppeli (Steel Ball Run): 10.507\n3. Stark (Frieren): 6.120\n4. Aqua Hoshino (Oshi no Ko): 5.750\n5. Gabimaru (Jigokuraku): 5.496\n6. Jinshi (Los diarios de la boticaria): 4.877\n\nDónde verlos: Jujutsu Kaisen, Frieren y la boticaria, en Crunchyroll; Steel Ball Run, en Netflix. Datos de AniList a 7 de diciembre.\n\nJinshi merecía más y lo sabemos. ¿Gojo o Gyro?",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #husbando #husbandos #animefan #gojosatoru #gyrozeppeli #jinshi #kusuriyanohitorigoto",
+  "fuentes": [
+    "Favoritos de cada personaje: AniList, consultados el 7/12/2026 con el generador (Gojo 39.389, Megumi 17.438, Yuta 11.753, Gyro 10.507, Johnny 7.728, Stark 6.120, Aqua 5.750, Gabimaru 5.496, Jinshi 4.877, Himmel 4.752, Qifrey 3.607, Taiki 1.159). Se queda el más votado de cada serie.",
+    "Jujutsu Kaisen T3, Jigokuraku T2 y Oshi no Ko T3 en invierno de 2026: Deccan Chronicle (https://www.deccanchronicle.com/entertainment/anime-winter-2026-lineup-jujutsu-kaisen-hells-paradise-oshi-no-ko-and-more-1925837)",
+    "Frieren T2 en invierno de 2026: Tirto (https://tirto.id/jadwal-anime-winter-2026-frieren-s2-jjk-s3-kapan-tayang-hoFH)",
+    "Steel Ball Run en Netflix (2026): What's on Netflix (https://www.whats-on-netflix.com/news/anime/every-anime-coming-to-netflix-december-2026/)",
+    "Los diarios de la boticaria T3 desde octubre de 2026 en Crunchyroll: ficha del 2/12 (Final Weapon, ANN)"
+  ],
+  "alt": "Carrusel de ocho diapositivas en negro, gris humo y plata: los husbandos de las series de 2026 ordenados por sus favoritos en AniList (Gojo Satoru, Gyro Zeppeli, Stark, Aqua Hoshino, Gabimaru y Jinshi), cada uno con su foto en un arco gótico, su número de favoritos y su serie."
+}
