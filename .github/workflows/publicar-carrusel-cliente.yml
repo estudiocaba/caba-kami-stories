@@ -25,7 +25,13 @@ jobs:
       - run: npm install --omit=dev --no-audit --no-fund
       - run: node src/clientes/publicar-carrusel.js "${{ inputs.cuenta }}" "${{ inputs.ficha }}"
         env:
-          SECRETOS: ${{ toJSON(secrets) }}
+          # Solo las claves de Instagram de los clientes (nunca las de @caba.kami): cada cuenta publica
+          # únicamente con las suyas. Al sumar un cliente, añade aquí sus dos secretos.
+          SECRETOS: >-
+            {"IG_TOKEN_ZS_PELUQUEROS": "${{ secrets.IG_TOKEN_ZS_PELUQUEROS }}",
+            "IG_USER_ZS_PELUQUEROS": "${{ secrets.IG_USER_ZS_PELUQUEROS }}",
+            "IG_TOKEN_LOTERIA_EL_PESCADOR": "${{ secrets.IG_TOKEN_LOTERIA_EL_PESCADOR }}",
+            "IG_USER_LOTERIA_EL_PESCADOR": "${{ secrets.IG_USER_LOTERIA_EL_PESCADOR }}"}
           PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/publico
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

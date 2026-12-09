@@ -26,7 +26,7 @@ clientes/<cuenta>/
 | `cta` | Llamada a la acción fija del cliente (sale en el cierre de los carruseles). |
 | `musica` | Pistas propias para las stories en video (`brillo`, `seda`, `verano`, de `musica/luminosa.py`). |
 | `stories` | `activo: true` para que se publiquen solas cada mañana (si están aprobadas); `video: true` y `duracion` (segundos) para stories en video con animación, transición y música. |
-| `instagram` | Nombres de los secretos de GitHub con el token y el id de la cuenta: `{"secretoToken": "IG_TOKEN_<CUENTA>", "secretoUsuario": "IG_USER_<CUENTA>"}`. Nunca el token en sí. |
+| `instagram` | Nombres de los secretos de GitHub con el token y el id de la cuenta: `{"secretoToken": "IG_TOKEN_<CUENTA>", "secretoUsuario": "IG_USER_<CUENTA>"}`. Nunca el token en sí. Además, añade esos dos secretos a la lista `SECRETOS` de `publicar-stories.yml` y `publicar-carrusel-cliente.yml` (cada workflow recibe solo las claves de los clientes, nunca las de @caba.kami). |
 
 ## Plantillas
 
