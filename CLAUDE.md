@@ -5,7 +5,7 @@
 - Texturas y sonidos: solo los de `texturas/` y `sonidos/`, todos de dominio público y registrados en `caba-kami-stories/LICENCIAS.md`. Si se añade uno nuevo, se registra ahí.
 - Ningún anime ni personaje se descarta por la estética de su imagen.
 - Para retocar el diseño sin volver a consultar AniList: `node src/carrusel/index.js <ficha> --sin-telegram --datos <datos.json de la rama publico>` (igual para `src/reel/index.js`).
-- Solo se publica lo que Camila marca como «Programado» en Notion.
+- caba.kami (cuenta propia de prueba) se publica sola: La Mensajera publica en su fecha lo que está en «Para revisar» o «Programado» (decisión de Camila, 9 dic 2026). En las cuentas de clientes solo se publica lo que Camila marca como «Programado».
 
 ## Clientes
 - Tabla Notion «Clientes del Aquelarre» (collection://41b6541a-381b-81ff-b30a-000b85b97763): una fila por cuenta, con su ficha de marca, reparto y quién aprueba. caba.kami está en Prueba.
@@ -15,7 +15,7 @@
 - **La Vidente** (domingos 18:41): tendencias → tabla Notion «Tendencias» (collection://41b6541a-381b-811b-8040-000b63f7b735).
 - **La Escriba** (lunes 10:13): guiones, copys y generación de las piezas en Idea de los próximos 9 días → «Para revisar».
 - **La Fábrica**: los workflows carrusel.yml y reel.yml (no es un agente; su estado lo actualizan la Escriba y la Guardiana).
-- **La Mensajera** (cada día 19:37): publica solo lo que está en «Programado» con fecha de hoy.
+- **La Mensajera** (cada día 19:37): publica lo de hoy: en caba.kami lo que está en «Para revisar» o «Programado»; en clientes, solo «Programado».
 - **La Guardiana** (cada día 21:23): revisa fallos y avisa solo si hay algo nuevo.
 - **La Recolectora** (cada día 08:07 y 15:07): pedidos de la tabla Notion «Rodajes» (collection://41b6541a-381b-810a-a19b-000b2e6ebc3b) → 5 videos con guion, orden de grabación y lista para llevar, dentro de la misma fila.
 - **Stories de clientes**: plantillas por marca en `caba-kami-stories/clientes/` (ver su README). La Escriba escribe la semana, `stories.yml` las genera, La Mensajera anota las aprobadas y `publicar-stories.yml` las publica cada mañana.
