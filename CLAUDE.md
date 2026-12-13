@@ -16,6 +16,7 @@
 - **La Escriba** (lunes 10:13): guiones, copys y generación de las piezas en Idea de los próximos 9 días → «Para revisar».
 - **La Fábrica**: los workflows carrusel.yml y reel.yml (no es un agente; su estado lo actualizan la Escriba y la Guardiana).
 - **La Mensajera** (cada día 19:37): publica lo de hoy: en caba.kami lo que está en «Para revisar» o «Programado»; en clientes, solo «Programado».
+- **La Campanera** (cada día 09:23): lanza la story diaria de anime (story-diaria.yml), que ya no usa el horario de GitHub.
 - **La Guardiana** (cada día 21:23): revisa fallos y avisa solo si hay algo nuevo.
 - **La Recolectora** (cada día 08:07 y 15:07): pedidos de la tabla Notion «Rodajes» (collection://41b6541a-381b-810a-a19b-000b2e6ebc3b) → 5 videos con guion, orden de grabación y lista para llevar, dentro de la misma fila.
 - **Stories de clientes**: plantillas por marca en `caba-kami-stories/clientes/` (ver su README). La Escriba escribe la semana, `stories.yml` las genera, La Mensajera anota las aprobadas y `publicar-stories.yml` las publica cada mañana.
