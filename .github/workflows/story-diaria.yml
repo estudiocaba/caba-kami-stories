@@ -1,10 +1,10 @@
 name: Story diaria de anime
 
 on:
-  schedule:
-    # 07:17 UTC = 08:17 en Canarias (09:17 península) en verano; una hora menos en invierno
-    - cron: "17 7 * * *"
-  workflow_dispatch: {}   # botón "Run workflow" para lanzarla a mano
+  # Sin horario de GitHub: su programador la lanzaba con 9 a 17 horas de retraso (dic. 2026).
+  # La lanza cada mañana, a hora fija, la tarea programada «La Campanera» (decisión de Camila, 13 dic. 2026).
+  # También se puede lanzar a mano con el botón "Run workflow".
+  workflow_dispatch: {}
 
 permissions:
   contents: write   # para guardar la imagen del día en la rama "publico"
