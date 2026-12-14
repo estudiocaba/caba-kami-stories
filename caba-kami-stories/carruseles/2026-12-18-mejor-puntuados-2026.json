@@ -11,181 +11,13 @@
       "Lo mejor",
       "de *2026*"
     ],
-    "bajada": "candidatos"
+    "bajada": "las series más vistas del año, ordenadas por nota"
   },
   "portadaDe": 0,
   "items": [
     {
-      "nombre": "Frieren",
-      "subtitulo": "SOUSOU NO FRIEREN · T2",
-      "anime": {
-        "busqueda": "Sousou no Frieren",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Steel Ball Run",
-      "subtitulo": "JOJO'S BIZARRE ADVENTURE",
-      "anime": {
-        "busqueda": "Steel Ball Run",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Bleach: Thousand-Year Blood War",
-      "subtitulo": "LA CALAMIDAD · ÚLTIMA PARTE",
-      "anime": {
-        "busqueda": "Bleach: Sennen Kessen-hen",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Mushoku Tensei",
-      "subtitulo": "TEMPORADA 3",
-      "anime": {
-        "busqueda": "Mushoku Tensei",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Witch Hat Atelier",
-      "subtitulo": "TONGARI BOUSHI NO ATELIER",
-      "anime": {
-        "busqueda": "Tongari Boushi no Atelier",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Oshi no Ko",
-      "subtitulo": "TEMPORADA 3",
-      "anime": {
-        "busqueda": "Oshi no Ko",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
-      "nombre": "Jujutsu Kaisen",
-      "subtitulo": "TEMPORADA 3",
-      "anime": {
-        "busqueda": "Jujutsu Kaisen",
-        "anio": 2026
-      },
-      "filas": [
-        [
-          "NOTA ANILIST",
-          "{nota}"
-        ],
-        [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
-        ]
-      ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
-    },
-    {
       "nombre": "Re:Zero",
-      "subtitulo": "TEMPORADA 4",
+      "subtitulo": "T4 · WHITE FOX",
       "anime": {
         "busqueda": "Re:Zero kara Hajimeru Isekai Seikatsu",
         "anio": 2026
@@ -196,22 +28,18 @@
           "{nota}"
         ],
         [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
+          "DÓNDE VERLA",
+          "Crunchyroll"
         ]
       ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
+      "comentario": "Subaru muere, vuelve y sufre otra vez. <b>Y se lleva la mejor nota.</b>",
+      "fuente": "FUENTE: ANILIST · CRUNCHYROLL"
     },
     {
-      "nombre": "Los diarios de la boticaria",
-      "subtitulo": "KUSURIYA NO HITORIGOTO · T3",
+      "nombre": "Bleach: Thousand-Year Blood War",
+      "subtitulo": "LA ÚLTIMA PARTE · PIERROT FILMS",
       "anime": {
-        "busqueda": "Kusuriya no Hitorigoto",
+        "busqueda": "Bleach: Sennen Kessen-hen",
         "anio": 2026
       },
       "filas": [
@@ -220,22 +48,18 @@
           "{nota}"
         ],
         [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
+          "DÓNDE VERLA",
+          "Disney+"
         ]
       ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
+      "comentario": "El anime empezó en 2004 y cierra en 2026. <b>La espera salió a cuenta.</b>",
+      "fuente": "FUENTE: ANILIST · DISNEY+ / VIZ"
     },
     {
-      "nombre": "Jigokuraku",
-      "subtitulo": "HELL'S PARADISE · T2",
+      "nombre": "Frieren",
+      "subtitulo": "T2 · MADHOUSE",
       "anime": {
-        "busqueda": "Jigokuraku",
+        "busqueda": "Sousou no Frieren",
         "anio": 2026
       },
       "filas": [
@@ -244,26 +68,91 @@
           "{nota}"
         ],
         [
-          "ESTUDIO",
-          "{estudio}"
-        ],
-        [
-          "EPISODIOS",
-          "{episodios} · {anio}"
+          "DÓNDE VERLA",
+          "Crunchyroll"
         ]
       ],
-      "comentario": "Candidato.",
-      "fuente": "FUENTE: ANILIST"
+      "comentario": "Una elfa que tarda décadas en entender lo que siente. <b>Nosotras, igual.</b>",
+      "fuente": "FUENTE: ANILIST · CRUNCHYROLL"
+    },
+    {
+      "nombre": "Jujutsu Kaisen",
+      "subtitulo": "T3 · MAPPA",
+      "anime": {
+        "busqueda": "Jujutsu Kaisen",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "Empata a 8,6 con un isekai y un thriller de idols. <b>Raro, pero justo.</b>",
+      "fuente": "FUENTE: ANILIST · CRUNCHYROLL"
+    },
+    {
+      "nombre": "Oshi no Ko",
+      "subtitulo": "T3 · DOGA KOBO",
+      "anime": {
+        "busqueda": "Oshi no Ko",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "El lado oscuro del mundo idol, tercera ronda. <b>Aqua sigue sin ir a terapia.</b>",
+      "fuente": "FUENTE: ANILIST · CRUNCHYROLL"
+    },
+    {
+      "nombre": "Mushoku Tensei",
+      "subtitulo": "T3 · STUDIO BIND",
+      "anime": {
+        "busqueda": "Mushoku Tensei",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "Rudeus sigue creciendo en otro mundo. <b>La polémica, también.</b>",
+      "fuente": "FUENTE: ANILIST · CRUNCHYROLL"
     }
   ],
   "cierre": {
     "pregunta": [
-      "¿Cuál",
-      "falta?"
+      "¿Re:Zero",
+      "o Frieren?"
     ],
-    "texto": "x"
+    "texto": "Notas de AniList a mediados de diciembre. Si tu favorita no está, ya sabes a quién votar."
   },
-  "copy": "x",
-  "hashtags": "#anime",
-  "alt": "x"
+  "copy": "Lo mejor de 2026, según la nota media de AniList 🌙\n\nTomamos las series más vistas del año y las ordenamos por nota:\n\n1. Re:Zero T4: 9,0 (Crunchyroll)\n2. Bleach: Thousand-Year Blood War, la última parte: 8,8 (Disney+)\n3. Frieren T2: 8,7 (Crunchyroll)\n4. Jujutsu Kaisen T3, Oshi no Ko T3 y Mushoku Tensei T3: triple empate a 8,6 (Crunchyroll)\n\nSteel Ball Run también saca 8,7, pero su ficha de AniList cuenta un solo episodio por ahora: la dejamos para cuando termine.\n\nSubaru sufriendo en lo más alto. Como tiene que ser. ¿Re:Zero o Frieren?",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #recomendacionesanime #animefan #animerecomendaciones #rezero #frieren #bleach",
+  "fuentes": [
+    "Notas medias, estudios y años: AniList, consultado el 14/12/2026 con el generador (Re:Zero T4 90, Bleach TYBW Kashin-tan 88, Frieren T2 87, Steel Ball Run 1st STAGE 87 con 1 episodio, Mushoku Tensei III 86, Oshi no Ko T3 86, Jujutsu Kaisen Shimetsu Kaiyuu Zenpen 86, Witch Hat Atelier 85, boticaria T3 85, Jigokuraku T2 82). Se quedan las 6 primeras; Steel Ball Run fuera por tener un solo episodio en AniList.",
+    "Re:Zero T4 desde el 8/4/2026 en Crunchyroll, White Fox: Entertainment Now (https://entertainmentnow.com/anime-news/rezero-season-4-april-2026-crunchyroll-premiere/)",
+    "Bleach TYBW última parte en Disney+ desde el 25/7/2026 (LATAM): Cultura Geek (https://culturageek.com.ar/bleach-temporada-final-estreno/); Disney+ internacional con doblaje en español: VIZ (https://www.viz.com/blog/posts/where-to-watch-bleach-thousand-year-blood-war-part-4)",
+    "Frieren T2 y Jujutsu Kaisen T3 en Crunchyroll en enero de 2026: SensaCine México (https://www.sensacine.com.mx/noticias/noticia-1000181902/)",
+    "Oshi no Ko T3 en Crunchyroll: El Comercio (https://elcomercio.pe/respuestas/farandula/oshi-no-ko-temporada-3-capitulo-6-hora-de-estreno-confirmado-cruchyroll-tdpe-noticia/) y Espinof",
+    "Mushoku Tensei T3 desde el 5/7/2026 en Crunchyroll: Anime Corner (https://animecorner.me/mushoku-tensei-season-3-unveils-july-2026-premiere-date/), Excélsior (https://www.excelsior.com.mx/espectaculos/estrenos-anime-crunchyroll-para-julio-2026)",
+    "Bleach: anime desde 2004 y final 22 años después: 3DJuegos (https://www.3djuegos.com/manga-anime/noticias/bleach-tiene-fecha-para-final-definitivo-que-fans-llevamos-22-anos-esperando/amp)"
+  ],
+  "alt": "Carrusel de ocho diapositivas en negro, gris humo y plata: las series más vistas de 2026 ordenadas por su nota media en AniList (Re:Zero T4, Bleach: Thousand-Year Blood War, Frieren T2, Jujutsu Kaisen T3, Oshi no Ko T3 y Mushoku Tensei T3), cada una con su póster oficial en un arco gótico, su nota y dónde verla."
 }

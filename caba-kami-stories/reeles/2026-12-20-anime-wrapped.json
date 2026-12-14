@@ -11,13 +11,13 @@
   "items": [
     {
       "etiqueta": "EL ANIME DEL AÑO",
-      "nombre": "Frieren",
+      "nombre": "Re:Zero",
       "anime": {
-        "busqueda": "Sousou no Frieren",
+        "busqueda": "Re:Zero kara Hajimeru Isekai Seikatsu",
         "anio": 2026
       },
       "dato": "{nota} EN ANILIST",
-      "subtitulo": "La mejor nota del año. Y sin levantar la voz."
+      "subtitulo": "Subaru sufre y nosotras le ponemos nota. Un nueve."
     },
     {
       "etiqueta": "EL HUSBANDO DEL AÑO",
@@ -30,9 +30,8 @@
     {
       "etiqueta": "LA CANCIÓN DEL AÑO",
       "nombre": "IRIS OUT",
-      "anime": {
-        "busqueda": "Chainsaw Man Movie: Reze-hen"
-      },
+      "personaje": "Reze",
+      "animeDelPersonaje": "Chainsaw Man",
       "dato": "Nº 1 EN SPOTIFY JAPÓN",
       "subtitulo": "Japón no pudo sacarse a Reze de la cabeza."
     }
@@ -45,6 +44,11 @@
     "cta": "GUÁRDALO PARA EL 31"
   },
   "musica": "niebla",
-  "copy": "PENDIENTE",
-  "hashtags": "#anime"
+  "copy": "Anime Wrapped 2026 🌙\n\nEl anime del año: Re:Zero T4, con un 9,0 en AniList, la nota más alta entre las series más vistas de 2026 (Crunchyroll).\nEl husbando del año: Gojo Satoru, con 39.389 favoritos en AniList, casi cuatro veces los del segundo.\nLa canción del año: «IRIS OUT», de Kenshi Yonezu, de la película de Chainsaw Man sobre Reze. Número 1 de Spotify Japón en 2026.\n\n¿Gojo o Reze?",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #animefan #husbando #animereels #rezero #gojosatoru #chainsawman",
+  "fuentes": [
+    "Nota de Re:Zero T4 (9,0): AniList, 14/12/2026, con el generador; las más vistas del año en el carrusel del 18/12.",
+    "Favoritos de Gojo (39.389) y de Gyro, el segundo (10.507): AniList, 7/12/2026 (carrusel del 14/12).",
+    "«IRIS OUT» nº 1 de las canciones japonesas más escuchadas en Spotify Japón en 2026: Real Sound, 2/12/2026 (https://realsound.jp/2026/12/post-2601377.html)"
+  ]
 }

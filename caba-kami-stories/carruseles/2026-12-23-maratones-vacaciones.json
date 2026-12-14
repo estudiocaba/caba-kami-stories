@@ -51,7 +51,7 @@
           "Un finde"
         ]
       ],
-      "comentario": "La temporada 2 lidera el otoño en Anime Corner. <b>Ponte al día antes de que te lo cuenten.</b>",
+      "comentario": "Su temporada 2 va primera en la encuesta de otoño de Anime Corner. <b>Ponte al día antes de que te lo cuenten.</b>",
       "fuente": "FUENTE: ANILIST · ANIME CORNER"
     },
     {
@@ -100,7 +100,14 @@
     ],
     "texto": "Horas de AniList: episodios por duración. El sueño que pierdas corre por tu cuenta."
   },
-  "copy": "PENDIENTE",
-  "hashtags": "#anime",
-  "alt": "PENDIENTE"
+  "copy": "Maratones para las vacaciones, con las horas exactas 🌙\n\nEpisodios por duración, con los datos de AniList, para que sepas cuánto sueño te cuesta cada una:\n\nUn finde: Evangelion, 10 horas (Netflix). Desde el 18 de diciembre, las cuatro películas Rebuild suman casi 8 más.\nUn finde: Blue Box, 10 horas (Netflix). La temporada 2 va primera en la encuesta de otoño de Anime Corner.\nUna semana: Fullmetal Alchemist: Brotherhood, 27 horas (Netflix).\nTodas las vacaciones: Hunter × Hunter (2011), 59 horas (Crunchyroll).\n\n¿Un finde o las vacaciones enteras?",
+  "hashtags": "#anime #otaku #animeespañol #animelatino #recomendacionesanime #animerecomendaciones #animefan #evangelion #bluebox #hunterxhunter",
+  "alt": "Carrusel de seis diapositivas en negro, gris humo y plata: cuatro animes para maratonear en vacaciones con sus horas exactas (Evangelion, 10 h; Blue Box, 10 h; Fullmetal Alchemist: Brotherhood, 27 h; Hunter × Hunter, 59 h), cada uno con su póster oficial en un arco gótico y su plan: un finde, una semana o todas las vacaciones.",
+  "fuentes": [
+    "Episodios y duración: AniList, con el generador (Evangelion 26 eps · 10 h; Ao no Hako 25 eps · 10 h; FMA: Brotherhood 64 eps · 27 h; Hunter × Hunter 2011 148 eps · 59 h; horas = episodios × duración).",
+    "Películas Rebuild en Netflix el 18/12, casi 8 horas, y Netflix con todo Evangelion en España: Espinof, 1/12/2026 (https://www.espinof.com/anime/buenas-noticias-para-fans-evangelion-tetralogia-peliculas-hideaki-anno-fija-su-fecha-estreno-netflix); estreno en todo el mundo: Engadget (https://www.engadget.com/2331047/all-four-rebuild-of-evangelion-movies-are-coming-to-netflix-on-december-18/)",
+    "Blue Box T2 primera en la semana 9 de otoño (9,06 %): Anime Corner (https://animecorner.me/fall-2026-anime-rankings-week-9/); T2 en Netflix desde el 4/10/2026: What's on Netflix (https://www.whats-on-netflix.com/news/anime/blue-box-season-2-netflix-release-date-everything-we-know/)",
+    "FMA: Brotherhood en Netflix España: JustWatch (https://www.justwatch.com/es/serie/fullmetal-alchemist-brotherhood) y fichas de Netflix México y Argentina.",
+    "Hunter × Hunter salió de Netflix el 1/8/2026 y está completa en Crunchyroll: Qué! (https://www.que.es/2026/08/01/anime-sale-de-netflix-agosto-2026/)"
+  ]
 }
