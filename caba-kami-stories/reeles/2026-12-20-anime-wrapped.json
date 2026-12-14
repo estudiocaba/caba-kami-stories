@@ -1,0 +1,50 @@
+{
+  "pieza": "Anime Wrapped 2026",
+  "fecha": "2026-12-20",
+  "plantilla": "lista",
+  "etiqueta": "RESUMEN DEL AÑO · 2026",
+  "titulo": [
+    "Anime",
+    "Wrapped 2026"
+  ],
+  "subtitulo": "el año en tres datos",
+  "items": [
+    {
+      "etiqueta": "EL ANIME DEL AÑO",
+      "nombre": "Frieren",
+      "anime": {
+        "busqueda": "Sousou no Frieren",
+        "anio": 2026
+      },
+      "dato": "{nota} EN ANILIST",
+      "subtitulo": "La mejor nota del año. Y sin levantar la voz."
+    },
+    {
+      "etiqueta": "EL HUSBANDO DEL AÑO",
+      "nombre": "Gojo Satoru",
+      "personaje": "Satoru Gojo",
+      "animeDelPersonaje": "Jujutsu Kaisen",
+      "dato": "39.389 FAVORITOS EN ANILIST",
+      "subtitulo": "Casi cuatro veces los del segundo. Ni hubo carrera."
+    },
+    {
+      "etiqueta": "LA CANCIÓN DEL AÑO",
+      "nombre": "IRIS OUT",
+      "anime": {
+        "busqueda": "Chainsaw Man Movie: Reze-hen"
+      },
+      "dato": "Nº 1 EN SPOTIFY JAPÓN",
+      "subtitulo": "Japón no pudo sacarse a Reze de la cabeza."
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Gojo",
+      "o Reze?"
+    ],
+    "cta": "GUÁRDALO PARA EL 31"
+  },
+  "musica": "niebla",
+  "copy": "PENDIENTE",
+  "hashtags": "#anime"
+}

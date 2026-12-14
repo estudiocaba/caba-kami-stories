@@ -1,0 +1,269 @@
+{
+  "pieza": "Los animes mejor puntuados de 2026",
+  "fecha": "2026-12-18",
+  "plantilla": "lista",
+  "pilar": "datos",
+  "portada": {
+    "etiqueta": "DATOS Y RANKINGS · 2026",
+    "banda": "DATOS Y RANKINGS",
+    "sobretitulo": "NOTA MEDIA EN ANILIST",
+    "titulo": [
+      "Lo mejor",
+      "de *2026*"
+    ],
+    "bajada": "candidatos"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Frieren",
+      "subtitulo": "SOUSOU NO FRIEREN · T2",
+      "anime": {
+        "busqueda": "Sousou no Frieren",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Steel Ball Run",
+      "subtitulo": "JOJO'S BIZARRE ADVENTURE",
+      "anime": {
+        "busqueda": "Steel Ball Run",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Bleach: Thousand-Year Blood War",
+      "subtitulo": "LA CALAMIDAD · ÚLTIMA PARTE",
+      "anime": {
+        "busqueda": "Bleach: Sennen Kessen-hen",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Mushoku Tensei",
+      "subtitulo": "TEMPORADA 3",
+      "anime": {
+        "busqueda": "Mushoku Tensei",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Witch Hat Atelier",
+      "subtitulo": "TONGARI BOUSHI NO ATELIER",
+      "anime": {
+        "busqueda": "Tongari Boushi no Atelier",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Oshi no Ko",
+      "subtitulo": "TEMPORADA 3",
+      "anime": {
+        "busqueda": "Oshi no Ko",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Jujutsu Kaisen",
+      "subtitulo": "TEMPORADA 3",
+      "anime": {
+        "busqueda": "Jujutsu Kaisen",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Re:Zero",
+      "subtitulo": "TEMPORADA 4",
+      "anime": {
+        "busqueda": "Re:Zero kara Hajimeru Isekai Seikatsu",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Los diarios de la boticaria",
+      "subtitulo": "KUSURIYA NO HITORIGOTO · T3",
+      "anime": {
+        "busqueda": "Kusuriya no Hitorigoto",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    },
+    {
+      "nombre": "Jigokuraku",
+      "subtitulo": "HELL'S PARADISE · T2",
+      "anime": {
+        "busqueda": "Jigokuraku",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ],
+        [
+          "ESTUDIO",
+          "{estudio}"
+        ],
+        [
+          "EPISODIOS",
+          "{episodios} · {anio}"
+        ]
+      ],
+      "comentario": "Candidato.",
+      "fuente": "FUENTE: ANILIST"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Cuál",
+      "falta?"
+    ],
+    "texto": "x"
+  },
+  "copy": "x",
+  "hashtags": "#anime",
+  "alt": "x"
+}

@@ -1,0 +1,106 @@
+{
+  "pieza": "Maratones para las vacaciones (con las horas exactas)",
+  "fecha": "2026-12-23",
+  "plantilla": "lista",
+  "pilar": "datos",
+  "portada": {
+    "etiqueta": "VACACIONES DE NAVIDAD",
+    "banda": "DATOS Y RANKINGS",
+    "sobretitulo": "EPISODIOS × DURACIÓN",
+    "titulo": [
+      "Maratones",
+      "con *horas*"
+    ],
+    "bajada": "cuánto te cuesta cada una, en horas de sueño"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Evangelion",
+      "subtitulo": "NEON GENESIS EVANGELION · NETFLIX",
+      "anime": {
+        "busqueda": "Shin Seiki Evangelion"
+      },
+      "filas": [
+        [
+          "HORAS",
+          "{horas} h · {episodios} episodios"
+        ],
+        [
+          "PLAN",
+          "Un finde"
+        ]
+      ],
+      "comentario": "Desde el 18 de diciembre, las cuatro películas Rebuild suman casi 8 horas más. <b>El finde se alarga.</b>",
+      "fuente": "FUENTE: ANILIST · ESPINOF"
+    },
+    {
+      "nombre": "Blue Box",
+      "subtitulo": "AO NO HAKO · NETFLIX",
+      "anime": {
+        "busqueda": "Ao no Hako",
+        "anio": 2024
+      },
+      "filas": [
+        [
+          "HORAS",
+          "{horas} h · {episodios} episodios"
+        ],
+        [
+          "PLAN",
+          "Un finde"
+        ]
+      ],
+      "comentario": "La temporada 2 lidera el otoño en Anime Corner. <b>Ponte al día antes de que te lo cuenten.</b>",
+      "fuente": "FUENTE: ANILIST · ANIME CORNER"
+    },
+    {
+      "nombre": "Fullmetal Alchemist: Brotherhood",
+      "subtitulo": "HAGANE NO RENKINJUTSUSHI · NETFLIX",
+      "anime": {
+        "busqueda": "Hagane no Renkinjutsushi: Fullmetal Alchemist"
+      },
+      "filas": [
+        [
+          "HORAS",
+          "{horas} h · {episodios} episodios"
+        ],
+        [
+          "PLAN",
+          "Una semana"
+        ]
+      ],
+      "comentario": "Dos hermanos, un error de alquimia y cero ganas de parar. <b>Adiós a la semana.</b>",
+      "fuente": "FUENTE: ANILIST · NETFLIX"
+    },
+    {
+      "nombre": "Hunter × Hunter",
+      "subtitulo": "HUNTER × HUNTER (2011) · CRUNCHYROLL",
+      "anime": {
+        "busqueda": "Hunter x Hunter (2011)"
+      },
+      "filas": [
+        [
+          "HORAS",
+          "{horas} h · {episodios} episodios"
+        ],
+        [
+          "PLAN",
+          "Todas las vacaciones"
+        ]
+      ],
+      "comentario": "Gon busca a su padre. Tú buscarás tiempo para dormir. <b>Y llegarás a Reyes con ojeras.</b>",
+      "fuente": "FUENTE: ANILIST · QUE.ES"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Un finde o",
+      "las vacaciones?"
+    ],
+    "texto": "Horas de AniList: episodios por duración. El sueño que pierdas corre por tu cuenta."
+  },
+  "copy": "PENDIENTE",
+  "hashtags": "#anime",
+  "alt": "PENDIENTE"
+}
