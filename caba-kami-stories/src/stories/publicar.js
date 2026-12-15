@@ -82,7 +82,7 @@ for (const cuenta of clientes) {
       }
     }
     if (!existsSync(path.join(dir, s.archivo))) { await avisar(`⚠️ Story de ${nombre}: está aprobada pero no encuentro el archivo.`); continue; }
-    if (!token || !igUserId) { await avisar(`⚠️ Story de ${nombre}: faltan los secretos de Instagram, no se publicó.`); break; }
+    if (!token || !igUserId) { console.log(`${cuenta}: faltan los secretos de Instagram.`); await avisar(`⚠️ Story de ${nombre}: faltan los secretos de Instagram, no se publicó.`); break; }
     try {
       const url = `${base}/stories/${cuenta}/${s.archivo}`;
       const id = await publishStory({ token, igUserId, ...(s.archivo.endsWith('.mp4') ? { videoUrl: url } : { imageUrl: url }) });
