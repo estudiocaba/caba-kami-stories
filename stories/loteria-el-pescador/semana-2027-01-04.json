@@ -1,0 +1,35 @@
+{
+  "cuenta": "loteria-el-pescador",
+  "semana": "2027-01-04",
+  "video": false,
+  "stories": [
+    {
+      "fecha": "2027-01-04",
+      "id": "2027-01-04-1",
+      "hora": "08:00",
+      "plantilla": "semana",
+      "archivo": "loteria-el-pescador-story-2027-01-04-1.jpg"
+    },
+    {
+      "fecha": "2027-01-05",
+      "id": "2027-01-05-1",
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "archivo": "loteria-el-pescador-story-2027-01-05-1.jpg"
+    },
+    {
+      "fecha": "2027-01-05",
+      "id": "2027-01-05-2",
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "archivo": "loteria-el-pescador-story-2027-01-05-2.jpg"
+    },
+    {
+      "fecha": "2027-01-06",
+      "id": "2027-01-06-1",
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "archivo": "loteria-el-pescador-story-2027-01-06-1.jpg"
+    }
+  ]
+}

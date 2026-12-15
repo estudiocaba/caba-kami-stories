@@ -1,0 +1,70 @@
+{
+  "cuenta": "loteria-el-pescador",
+  "semana": "2026-12-21",
+  "video": false,
+  "stories": [
+    {
+      "fecha": "2026-12-21",
+      "id": "2026-12-21-1",
+      "hora": "08:00",
+      "plantilla": "semana",
+      "archivo": "loteria-el-pescador-story-2026-12-21-1.jpg"
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "2026-12-21-2",
+      "hora": "17:00",
+      "plantilla": "cuenta",
+      "archivo": "loteria-el-pescador-story-2026-12-21-2.jpg"
+    },
+    {
+      "fecha": "2026-12-22",
+      "id": "2026-12-22-1",
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "archivo": "loteria-el-pescador-story-2026-12-22-1.jpg"
+    },
+    {
+      "fecha": "2026-12-22",
+      "id": "2026-12-22-2",
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "archivo": "loteria-el-pescador-story-2026-12-22-2.jpg"
+    },
+    {
+      "fecha": "2026-12-23",
+      "id": "2026-12-23-1",
+      "hora": "08:00",
+      "plantilla": "como",
+      "archivo": "loteria-el-pescador-story-2026-12-23-1.jpg"
+    },
+    {
+      "fecha": "2026-12-24",
+      "id": "2026-12-24-1",
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "archivo": "loteria-el-pescador-story-2026-12-24-1.jpg"
+    },
+    {
+      "fecha": "2026-12-25",
+      "id": "2026-12-25-1",
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "archivo": "loteria-el-pescador-story-2026-12-25-1.jpg"
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "2026-12-26-1",
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "archivo": "loteria-el-pescador-story-2026-12-26-1.jpg"
+    },
+    {
+      "fecha": "2026-12-27",
+      "id": "2026-12-27-1",
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "archivo": "loteria-el-pescador-story-2026-12-27-1.jpg"
+    }
+  ]
+}
