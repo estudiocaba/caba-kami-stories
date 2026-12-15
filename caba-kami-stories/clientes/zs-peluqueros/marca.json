@@ -51,7 +51,7 @@
     "verano"
   ],
   "stories": {
-    "activo": false,
+    "activo": true,
     "video": true,
     "duracion": 8,
     "hora": "09:30"
