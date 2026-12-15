@@ -26,7 +26,8 @@
       "fecha": "2026-12-22",
       "foto": {
         "buscar": "bow hair"
-      }
+      },
+      "etiqueta": "Encuesta ZS"
     },
     {
       "plantilla": "tip",
@@ -60,7 +61,7 @@
     },
     {
       "plantilla": "tip",
-      "titulo": "Después de las fiestas",
+      "titulo": "Ritual post fiestas",
       "texto": "Agua tibia, mascarilla y descanso de plancha: tu cabello lo *agradece*.",
       "fecha": "2026-12-26",
       "foto": {
@@ -79,7 +80,8 @@
       "fecha": "2026-12-27",
       "foto": {
         "buscar": "hair dye"
-      }
+      },
+      "etiqueta": "Colores 2027"
     }
   ]
 }

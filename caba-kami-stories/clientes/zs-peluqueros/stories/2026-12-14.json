@@ -39,7 +39,7 @@
     },
     {
       "plantilla": "tip",
-      "titulo": "Tip del día",
+      "titulo": "El consejo del salón",
       "texto": "Trae una foto de referencia: nos ahorra *mil palabras*.",
       "fecha": "2026-12-17",
       "foto": {
@@ -67,8 +67,8 @@
     },
     {
       "plantilla": "tip",
-      "titulo": "Idea de peinado",
-      "texto": "Ondas *suaves*: el peinado que va con todo.",
+      "titulo": "Tendencia",
+      "texto": "Ondas *abiertas*: la melena con movimiento que se lleva este invierno.",
       "fecha": "2026-12-20",
       "foto": {
         "buscar": "woman wavy"
