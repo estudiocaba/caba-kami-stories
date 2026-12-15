@@ -15,6 +15,7 @@ import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
 import { htmlStory, htmlStoryEditorial } from './plantillas.js';
+import { htmlStoryLoteria } from '../clientes/loteria-stories.js';
 import { resolverFotos } from '../clientes/fotos.js';
 import { fetchConReintento } from '../telegram.js';
 import { cargarMarca, fotoSrc, revisar, RAIZ } from '../clientes/marca.js';
@@ -34,6 +35,9 @@ if (fecha) archivo = semanas.filter(f => f.slice(0, 10) <= fecha).at(-1);
 if (!archivo) { console.log(`${cuenta}: no hay semanas de stories.`); process.exit(0); }
 const semana = JSON.parse(readFileSync(path.join(dirSemanas, archivo), 'utf8'));
 const stories = semana.stories.filter(s => !fecha || s.fecha === fecha);
+// Varias stories el mismo día: cada una lleva "n" (1, 2, 3…) y, si se quiere, "hora" (HH:MM, hora canaria).
+// Su id es AAAA-MM-DD-n (o solo la fecha si es la única del día y no lleva "n"); es el que se aprueba.
+const idDe = s => (s.n != null ? `${s.fecha}-${s.n}` : s.fecha);
 
 const fallos = stories.flatMap(s => revisar(s, marca).map(f => `${s.fecha}: ${f}`));
 if (fallos.length) {
@@ -59,6 +63,7 @@ function musica(fechaStory) {
 // Fotos de internet (estilo editorial): se buscan y se fijan antes de generar
 const creditos = {};
 for (const s of stories) {
+  if (marca.estilo === 'loteria') continue;   // solo fotos propias de la carpeta del cliente
   const dirFotos = path.join(OUT, `fotos-${s.fecha}`); mkdirSync(dirFotos, { recursive: true });
   const r = await resolverFotos(s, dirFotos, { dirLocal: path.join(dirCliente, 'fotos', 'stories'), numero: Number(s.fecha.slice(8, 10)) });
   if (r.textoCreditos) creditos[s.fecha] = r.textoCreditos;
@@ -68,19 +73,20 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH 
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
 const hechas = [];
 for (const s of stories) {
-  const html = (marca.estilo === 'editorial' ? htmlStoryEditorial : htmlStory)(s, marca, video).replace(/data-foto="([^"]*)"/g, (_, ref) => (ref ? `style="background-image:url('${fotoSrc(ref, dirCliente)}')"` : ''))
+  const id = idDe(s);
+  const html = (marca.estilo === 'editorial' ? htmlStoryEditorial : marca.estilo === 'loteria' ? htmlStoryLoteria : htmlStory)(s, marca, video).replace(/data-foto="([^"]*)"/g, (_, ref) => (ref ? `style="background-image:url('${fotoSrc(ref, dirCliente)}')"` : ''))
     .replace(/url\('(fotos\/[^']+)'\)/g, (_, ref) => `url('${fotoSrc(ref, dirCliente)}')`);
-  const tmp = path.join(OUT, `${s.fecha}.html`);
+  const tmp = path.join(OUT, `${id}.html`);
   writeFileSync(tmp, html);
   await page.goto('file://' + tmp, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
-  const base = path.join(OUT, `${cuenta}-story-${s.fecha}`);
+  const base = path.join(OUT, `${cuenta}-story-${id}`);
   const story = page.locator('.story');
   if (!video) {
     await story.screenshot({ path: `${base}.jpg`, type: 'jpeg', quality: 92 });
-    hechas.push({ fecha: s.fecha, plantilla: s.plantilla, archivo: path.basename(`${base}.jpg`), creditos: creditos[s.fecha] });
+    hechas.push({ fecha: s.fecha, id, hora: s.hora ?? null, plantilla: s.plantilla, archivo: path.basename(`${base}.jpg`), creditos: creditos[s.fecha] });
   } else {
-    const frames = path.join(OUT, `frames-${s.fecha}`);
+    const frames = path.join(OUT, `frames-${id}`);
     rmSync(frames, { recursive: true, force: true }); mkdirSync(frames);
     const n = Math.round(video * FPS);
     for (let i = 0; i < n; i++) {
@@ -96,9 +102,9 @@ for (const s of stories) {
       '-map', '0:v', '-map', '[a]', '-t', String(video), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
       '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', `${base}.mp4`]);
     rmSync(frames, { recursive: true, force: true });
-    hechas.push({ fecha: s.fecha, plantilla: s.plantilla, archivo: path.basename(`${base}.mp4`), portada: path.basename(`${base}.jpg`), creditos: creditos[s.fecha] });
+    hechas.push({ fecha: s.fecha, id, hora: s.hora ?? null, plantilla: s.plantilla, archivo: path.basename(`${base}.mp4`), portada: path.basename(`${base}.jpg`), creditos: creditos[s.fecha] });
   }
-  console.log(`  ${s.fecha} · ${s.plantilla}${video ? ' · video' : ''}`);
+  console.log(`  ${id}${s.hora ? ` ${s.hora}` : ''} · ${s.plantilla}${video ? ' · video' : ''}`);
 }
 await browser.close();
 writeFileSync(path.join(OUT, 'semana.json'), JSON.stringify({ cuenta, semana: archivo.slice(0, 10), video: !!video, stories: hechas }, null, 2));
@@ -107,7 +113,7 @@ const env = process.env;
 const api = env.TELEGRAM_BOT_TOKEN && `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}`;
 const dias = d => new Date(d + 'T12:00:00Z').toLocaleDateString('es', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
 if (!args.includes('--sin-telegram') && api && env.TELEGRAM_CHAT_ID && hechas.length) {
-  const pie = `Stories de ${marca.nombre} para revisar:\n${hechas.map(h => `· ${dias(h.fecha)}: ${h.plantilla}`).join('\n')}\n\nSe publican solas las que marques como «Programado» en Notion.`;
+  const pie = `Stories de ${marca.nombre} para revisar:\n${hechas.map(h => `· ${dias(h.fecha)}${h.hora ? ` ${h.hora}` : ''}: ${h.plantilla}`).join('\n')}\n\nSe publican solas las que marques como «Programado» en Notion.`;
   if (video) {
     for (const [i, h] of hechas.entries()) {   // los videos de uno en uno, para verlos con sonido
       const form = new FormData();

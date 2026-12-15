@@ -59,6 +59,10 @@ Las fotos pueden ser una ruta dentro de la carpeta del cliente (`fotos/x.jpg`) o
 
 Generar: `node src/clientes/carrusel.js <cuenta> <ficha>` o el workflow **Carrusel de cliente (generar)** (`carrusel-cliente.yml`, admite un prefijo como `2026-12` para todo el mes). Publicar: **Carrusel de cliente (publicar)**, solo desde La Mensajera.
 
+## Varias stories al día (Lotería El Pescador)
+
+Una story puede llevar `"n"` (orden del día: 1, 2…) y `"hora"` (HH:MM, hora canaria, cuándo se publica). Su id es `AAAA-MM-DD-n` y el archivo `<cuenta>-story-AAAA-MM-DD-n.jpg`. La Mensajera aprueba por id (la Pieza de Notion empieza por «Story AAAA-MM-DD-n»). `publicar-stories.yml` publica cada una desde 30 min antes hasta 3 h después de su hora; si se pasa, no la publica y avisa. Las del estilo `loteria` usan las plantillas de `src/clientes/loteria-stories.js` (`hoy`, `aviso`, `cuenta`, `semana`, `como`, `mensaje`). Las stories de bote de esta cuenta las publica aparte el repositorio botes-el-pescador.
+
 ## Cómo fluye
 
 1. **Lunes, La Escriba** escribe `stories/<lunes>.json` con las 7 stories, lanza **Stories de clientes (generar)** (`stories.yml`) y crea en el calendario de Notion una fila por día con Formato = Story y Estado = «Para revisar». Las imágenes llegan a Telegram.

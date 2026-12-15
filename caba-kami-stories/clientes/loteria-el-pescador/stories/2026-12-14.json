@@ -1,0 +1,85 @@
+{
+  "semana": "2026-12-14",
+  "stories": [
+    {
+      "fecha": "2026-12-16",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 6,
+      "unidad": "días",
+      "linea1": "Lotería de Navidad",
+      "linea2": "Martes 22 de diciembre",
+      "foto": "fotos/stories/decimos.jpg"
+    },
+    {
+      "fecha": "2026-12-17",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 5,
+      "unidad": "días",
+      "linea1": "Lotería de Navidad",
+      "linea2": "Martes 22 de diciembre",
+      "foto": "fotos/stories/decimos-pared.jpg",
+      "fotoPos": "center 85%"
+    },
+    {
+      "fecha": "2026-12-18",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 4,
+      "unidad": "días",
+      "linea1": "Lotería de Navidad",
+      "linea2": "Martes 22 de diciembre",
+      "foto": "fotos/stories/decimos.jpg"
+    },
+    {
+      "fecha": "2026-12-18",
+      "n": 2,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "Euromillones",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "19:30"
+    },
+    {
+      "fecha": "2026-12-19",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 3,
+      "unidad": "días",
+      "linea1": "Lotería de Navidad",
+      "linea2": "Martes 22 de diciembre",
+      "foto": "fotos/stories/decimos-pared.jpg",
+      "fotoPos": "center 85%"
+    },
+    {
+      "fecha": "2026-12-20",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 2,
+      "unidad": "días",
+      "linea1": "Lotería de Navidad",
+      "linea2": "Martes 22 de diciembre",
+      "foto": "fotos/stories/decimos.jpg"
+    },
+    {
+      "fecha": "2026-12-20",
+      "n": 2,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "El Gordo",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "20:15"
+    }
+  ]
+}
