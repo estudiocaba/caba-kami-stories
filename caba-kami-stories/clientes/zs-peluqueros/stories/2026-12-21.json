@@ -7,11 +7,12 @@
         "*3* días",
         "para Nochebuena"
       ],
-      "bajada": "¡Ya casi! ¿Lista tu melena?",
+      "bajada": "Agenda prácticamente completa. Si aún no tienes cita, llámanos hoy.",
       "fecha": "2026-12-21",
       "foto": {
         "buscar": "christmas tree lights"
-      }
+      },
+      "cta": "Pide tu cita por teléfono"
     },
     {
       "plantilla": "pregunta",
@@ -34,7 +35,8 @@
       "fecha": "2026-12-23",
       "foto": {
         "buscar": "hairdressers"
-      }
+      },
+      "logo": true
     },
     {
       "plantilla": "tip",
@@ -43,16 +45,18 @@
       "fecha": "2026-12-24",
       "foto": {
         "buscar": "christmas dinner table"
-      }
+      },
+      "logo": true
     },
     {
       "plantilla": "tip",
       "titulo": "Navidad",
-      "texto": "¡Feliz *Navidad*! Hoy toca descansar… y lucir el peinado de anoche.",
+      "texto": "¡Feliz *Navidad*! Que el peinado de anoche te dure hasta la sobremesa.",
       "fecha": "2026-12-25",
       "foto": {
         "buscar": "christmas morning"
-      }
+      },
+      "logo": true
     },
     {
       "plantilla": "tip",

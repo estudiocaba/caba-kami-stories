@@ -14,7 +14,7 @@
   },
   "pesoTitulo": 400,
   "esquinas": 18,
-  "logo": null,
+  "logo": "logo.png",
   "plantillas": [
     "portada",
     "tip",
@@ -60,7 +60,7 @@
     "secretoToken": "IG_TOKEN_ZS_PELUQUEROS",
     "secretoUsuario": "IG_USER_ZS_PELUQUEROS"
   },
-  "nota": "Estética copiada de su Instagram (capturas de Camila, 17 nov. 2026). Logo PENDIENTE: mientras tanto, versión tipográfica. Fotos de tendencias: bancos con licencia comercial (Pexels/Openverse); nunca antes y después de internet.",
+  "nota": "Estética copiada de su Instagram (capturas de Camila, 17 nov. 2026). Logo: logo.png (de Camila, 15 dic. 2026). Fotos de tendencias: bancos con licencia comercial (Pexels/Openverse); nunca antes y después de internet.",
   "estilo": "editorial",
   "web": "www.zspeluqueros.com",
   "sigla": "ZS",

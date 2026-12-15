@@ -120,3 +120,73 @@ export function seccionEditorial(d, m, H, conFranjas = true) {
   if (!f) throw new Error(`Tipo desconocido en el estilo editorial: ${d.tipo}. Hay: ${Object.keys(TIPOS).join(', ')}`);
   return `${f(d, m, H)}${conFranjas && d.tipo !== 'cierre' ? franjas(m) : ''}`;
 }
+
+// ── Stories editoriales (1080×1920) ─────────────────────────────────────────────────────────────────────
+// Sin franjas de cuenta y web (petición de Camila, 15 dic. 2026). Todo centrado y repartido en tres
+// alturas dentro de la zona segura de Instagram (arriba 250 px de barra, abajo 340 px de respuesta):
+// arriba (logo o etiqueta), centro (lo principal) y abajo (texto secundario o llamada). Abajo del todo,
+// centrada, la cuenta como marca de agua. El logo sale en portada y cierre, o en cualquier story con
+// "logo": true ("logo": false lo quita).
+export function cssStory(m) {
+  const X = m.fuentes.texto, c = m.colores;
+  return `
+.velo{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,15,12,.62) 0%,rgba(20,15,12,.30) 30%,rgba(20,15,12,.38) 62%,rgba(20,15,12,.78) 100%)}
+.velo.fuerte{background:rgba(30,23,20,.66)}
+.zona.zs{position:absolute;left:96px;right:96px;top:290px;bottom:440px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.zs .medio{display:flex;flex-direction:column;align-items:center;gap:36px}
+.zs .vacio{height:1px}
+.logo-s{height:190px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.45))}
+.logo-s.grande{height:330px}
+.eti{display:flex;align-items:center;gap:22px;font:600 28px '${X}',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:${c.suave}}
+.eti i{width:70px;height:2px;background:${c.acento};display:block}
+.gran{font-family:'${m.fuentes.titulo}',serif;font-weight:400;line-height:1.02;letter-spacing:-.005em;text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.gran em{font-style:italic;color:${c.suave}}
+.sub{font:400 40px/1.38 '${X}',sans-serif;max-width:820px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.sub em{font-style:italic}
+.raya{width:90px;height:3px;background:${c.acento}}
+.cta{font:600 30px '${X}',sans-serif;letter-spacing:.14em;text-transform:uppercase;border:2px solid rgba(255,255,255,.85);border-radius:999px;padding:20px 46px;background:rgba(0,0,0,.25)}
+.agua{position:absolute;left:0;right:0;bottom:372px;text-align:center;font:500 26px '${X}',sans-serif;letter-spacing:.2em;color:#fff;opacity:.78;z-index:6;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+`;
+}
+
+const tamTitulo = (lineas, max, ancho = 888) => {
+  const largo = Math.max(...lineas.map(l => l.replace(/\*/g, '').length));
+  return Math.min(max, Math.round(ancho / (0.36 * Math.max(6, largo))));
+};
+const logoS = (m, grande) => (m.logo ? `<img class="logo-s${grande ? ' grande' : ''}" src="${m.logo}">` : logo({ ...m, _story: true }));
+const eti = t => `<div class="eti"><i></i><span>${enf(t)}</span><i></i></div>`;
+
+const STORY = {
+  portada: (d, m) => {
+    const lineas = Array.isArray(d.titulo) ? d.titulo : [d.titulo];
+    return `<div class="foto llena" style="${bg(d.foto)}"></div><div class="velo"></div>
+    <div class="zona zs">${d.logo === false ? '<div class="vacio"></div>' : logoS(m)}
+      <div class="gran serif" style="font-size:${tamTitulo(lineas, 190)}px;line-height:.9">${lineas.map(l => `<div>${enf(l)}</div>`).join('')}</div>
+      <div class="medio"><div class="raya"></div>${d.bajada ? `<div class="sub">${enf(d.bajada)}</div>` : ''}${d.cta ? `<div class="cta">${enf(d.cta)}</div>` : ''}</div></div>`;
+  },
+  tip: (d, m) => {
+    const largo = String(d.texto ?? '').replace(/\*/g, '').length;
+    const t = largo > 70 ? 76 : largo > 45 ? 88 : 104;
+    return `<div class="foto llena" style="${bg(d.foto)}"></div><div class="velo fuerte"></div>
+    <div class="zona zs">${d.logo ? logoS(m) : d.titulo ? eti(d.titulo) : '<div class="vacio"></div>'}
+      <div class="medio">${d.logo && d.titulo ? eti(d.titulo) : ''}<div class="gran" style="font-size:${t}px">${enf(d.texto)}</div></div>
+      <div class="medio">${d.consejo ? `<div class="sub">${enf(d.consejo)}</div>` : ''}${d.cta ? `<div class="cta">${enf(d.cta)}</div>` : '<div class="raya"></div>'}</div></div>`;
+  },
+  pregunta: (d, m) => `<div class="foto llena" style="${bg(d.foto)}"></div><div class="velo fuerte"></div>
+    <div class="zona zs">${d.logo ? logoS(m) : eti(d.etiqueta ?? 'Pregunta del día')}
+      <div class="medio"><div class="gran serif" style="font-size:${tamTitulo([d.pregunta], 116, 2200)}px;line-height:.95">${enf(d.pregunta)}</div>
+        ${(d.opciones ?? []).map(o => `<div class="opcion">${enf(o)}</div>`).join('')}</div>
+      <div class="sub" style="font-size:32px;opacity:.9">${enf(d.pie ?? 'Respóndenos por mensaje')}</div></div>`,
+  cierre: (d, m) => `<div class="foto llena" style="${bg(d.foto)};filter:blur(6px);transform:scale(1.06)"></div><div class="velo fuerte" style="background:rgba(36,26,20,.68)"></div>
+    <div class="zona zs">${logoS(m, true)}
+      <div class="medio"><div class="gran" style="font-size:78px"><em>${enf(d.pregunta ?? '')}</em></div>
+        ${d.texto ? `<div class="sub">${enf(d.texto)}</div>` : ''}
+        <div class="gran serif" style="font-size:150px;font-weight:300">${esc(m.ctaCorta ?? 'Pide tu cita')}</div></div>
+      <div class="sub" style="font-size:34px">${enf(m.ctaDetalle ?? m.cta ?? '')}</div></div>`,
+};
+
+export function seccionStory(d, m) {
+  const f = STORY[d.plantilla] ?? (TIPOS[d.plantilla] && ((dd, mm) => TIPOS[d.plantilla]({ ...dd, tipo: d.plantilla }, mm, 1920)));
+  if (!f) throw new Error(`Plantilla de story desconocida en el estilo editorial: ${d.plantilla}`);
+  return `${f(d, m)}<div class="agua">${esc(m.handle)}</div>`;
+}

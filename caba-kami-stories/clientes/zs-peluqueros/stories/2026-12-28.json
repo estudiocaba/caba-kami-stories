@@ -7,11 +7,12 @@
         "*3* días",
         "para Nochevieja"
       ],
-      "bajada": "¿Lo celebramos con un buen peinado?",
+      "bajada": "La agenda de Nochevieja está *casi completa* en los dos salones.",
       "fecha": "2026-12-28",
       "foto": {
         "buscar": "fireworks"
-      }
+      },
+      "cta": "Pide tu cita por teléfono"
     },
     {
       "plantilla": "tip",
@@ -28,7 +29,8 @@
       "fecha": "2026-12-30",
       "foto": {
         "buscar": "woman curls"
-      }
+      },
+      "texto": "Últimas citas del año: quedan muy pocas."
     },
     {
       "plantilla": "tip",
@@ -37,7 +39,8 @@
       "fecha": "2026-12-31",
       "foto": {
         "buscar": "new year celebration"
-      }
+      },
+      "logo": true
     }
   ]
 }
