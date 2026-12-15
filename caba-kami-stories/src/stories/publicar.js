@@ -1,5 +1,6 @@
 // Publica las stories del día de todos los clientes, solo las aprobadas.
-//   node src/stories/publicar.js <carpeta de la rama publico> [--fecha AAAA-MM-DD] [--ahora HH:MM]
+//   node src/stories/publicar.js <carpeta de la rama publico> [--fecha AAAA-MM-DD] [--ahora HH:MM] [--cuenta <cuenta>]
+//   --cuenta: solo ese cliente (La Relojera lo usa para Lotería El Pescador, así no adelanta las de otros).
 //
 // La aprobación la deja La Mensajera: cada tarde, por cada story en «Programado» en Notion para el día
 // siguiente, añade su id a stories/<cuenta>/aprobadas.txt en la rama publico. El id es la fecha
@@ -53,8 +54,10 @@ function storiesDeHoy(dir, cuenta) {
   return [...porId.values()].sort((a, b) => (a.hora ?? '00:00').localeCompare(b.hora ?? '00:00') || a.id.localeCompare(b.id, 'es', { numeric: true }));
 }
 
+const soloCuenta = opt('--cuenta');
 const clientes = readdirSync(path.join(RAIZ, 'clientes'), { withFileTypes: true }).filter(d => d.isDirectory()
-  && existsSync(path.join(RAIZ, 'clientes', d.name, 'marca.json'))).map(d => d.name);
+  && existsSync(path.join(RAIZ, 'clientes', d.name, 'marca.json'))).map(d => d.name)
+  .filter(c => !soloCuenta || c === soloCuenta);
 
 console.log(`Hoy ${hoy}, ${ahora} (hora canaria)`);
 for (const cuenta of clientes) {

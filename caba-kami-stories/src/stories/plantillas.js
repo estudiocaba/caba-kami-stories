@@ -198,12 +198,12 @@ export function resolverFotos(html, dirCliente) {
 }
 
 // Stories del estilo editorial (fotos a sangre, serif condensada): ver src/clientes/editorial.js
-import { cssEditorial, seccionEditorial } from '../clientes/editorial.js';
+import { cssEditorial, cssStory, seccionStory } from '../clientes/editorial.js';
 export function htmlStoryEditorial(story, marca, video = 0) {
   const fuentes = [...new Set([marca.fuentes.titulo, marca.fuentes.texto])].flatMap(n => fuenteCss(n, [300, 400, 500, 600, 700, 800, 900]));
   return `<!doctype html><html lang="es"><head><meta charset="utf-8">
 ${fuentes.map(u => `<link rel="stylesheet" href="${u}">`).join('\n')}
-<style>${cssEditorial(marca, 1920)}${video ? animCss(marca, video) : ''}</style></head><body>
-<div class="story ed">${seccionEditorial({ ...story, tipo: story.plantilla }, marca, 1920)}${video ? '<div class="cortina entra"></div><div class="cortina sale"></div>' : ''}</div>
+<style>${cssEditorial(marca, 1920)}${cssStory(marca)}${video ? animCss(marca, video) : ''}</style></head><body>
+<div class="story ed">${seccionStory(story, marca)}${video ? '<div class="cortina entra"></div><div class="cortina sale"></div>' : ''}</div>
 ${video ? `<script>${ANIM_JS}</script>` : ''}</body></html>`;
 }

@@ -68,7 +68,7 @@ Una story puede llevar `"n"` (orden del día: 1, 2…) y `"hora"` (HH:MM, hora c
 1. **Lunes, La Escriba** escribe `stories/<lunes>.json` con las 7 stories, lanza **Stories de clientes (generar)** (`stories.yml`) y crea en el calendario de Notion una fila por día con Formato = Story y Estado = «Para revisar». Las imágenes llegan a Telegram.
 2. **Camila** marca como «Programado» las que aprueba.
 3. **Cada tarde, La Mensajera** anota en la rama `publico` (`stories/<cuenta>/aprobadas.txt`) las stories aprobadas del día siguiente.
-4. **Cada mañana, Stories de clientes (publicar)** (`publicar-stories.yml`) publica la del día de cada cliente con `stories.activo`, solo si está aprobada, y la anota en `publicadas.txt`.
+4. **Cada mañana a las 09:23, La Campanera lanza Stories de clientes (publicar)** (`publicar-stories.yml`), que publica la del día de cada cliente con `stories.activo`, solo si está aprobada, y la anota en `publicadas.txt`.
 
 Probar en local: `node src/stories/index.js ejemplo-salon --sin-telegram` (deja las imágenes en `out/stories/ejemplo-salon/`).
 

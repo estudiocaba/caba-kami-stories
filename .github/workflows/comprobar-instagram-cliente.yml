@@ -1,0 +1,31 @@
+name: Comprobar Instagram de un cliente
+
+# Comprueba que las claves de Instagram de un cliente son válidas y apuntan a su cuenta. No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      cuenta:
+        description: "Carpeta del cliente en clientes/, por ejemplo zs-peluqueros"
+        required: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: caba-kami-stories
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --omit=dev --no-audit --no-fund
+      - name: Comprobar
+        env:
+          # Solo las claves de los clientes (nunca las de @caba.kami), igual que publicar-stories.yml.
+          SECRETOS: >-
+            {"IG_TOKEN_ZS_PELUQUEROS": "${{ secrets.IG_TOKEN_ZS_PELUQUEROS }}",
+            "IG_USER_ZS_PELUQUEROS": "${{ secrets.IG_USER_ZS_PELUQUEROS }}",
+            "IG_TOKEN_LOTERIA_EL_PESCADOR": "${{ secrets.IG_TOKEN_LOTERIA_EL_PESCADOR }}",
+            "IG_USER_LOTERIA_EL_PESCADOR": "${{ secrets.IG_USER_LOTERIA_EL_PESCADOR }}"}
+        run: node src/clientes/ig-check-cliente.js "${{ inputs.cuenta }}"
