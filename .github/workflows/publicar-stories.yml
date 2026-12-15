@@ -4,8 +4,10 @@ name: Stories de clientes (publicar)
 # solo si La Mensajera la dejó aprobada (stories/<cuenta>/aprobadas.txt en la rama publico).
 # No toca la story diaria de anime de caba.kami (story-diaria.yml).
 on:
-  schedule:
-    - cron: "43 8 * * *"   # 08:43 UTC = 08:43 en Canarias en invierno (09:43 en verano)
+  # Sin horario de GitHub: su programador la lanzaba con 9 a 21 horas de retraso (dic. 2026), y como
+  # publicar.js toma la fecha de «hoy» al arrancar, una ejecución pasada la medianoche publicaba la story
+  # del día siguiente de madrugada. La lanza cada mañana, a hora fija (09:23 en Canarias), la tarea
+  # programada «La Campanera», justo después de la story diaria de anime.
   workflow_dispatch:
     inputs:
       fecha:
