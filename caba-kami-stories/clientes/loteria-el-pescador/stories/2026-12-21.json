@@ -1,0 +1,144 @@
+{
+  "semana": "2026-12-21",
+  "stories": [
+    {
+      "fecha": "2026-12-21",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "semana",
+      "filas": [
+        {
+          "dia": "Lun 21",
+          "juegos": "Primitiva · Bonoloto · Eurodreams"
+        },
+        {
+          "dia": "Mar 22",
+          "juegos": "Lotería de Navidad",
+          "destacado": true
+        },
+        {
+          "dia": "Mar 22",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Mié 23",
+          "juegos": "Bonoloto"
+        },
+        {
+          "dia": "Jue 24",
+          "juegos": "Primitiva · Bonoloto · Eurodreams · L. Nacional"
+        },
+        {
+          "dia": "Vie 25",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Sáb 26",
+          "juegos": "Primitiva · Bonoloto"
+        },
+        {
+          "dia": "Dom 27",
+          "juegos": "El Gordo · Bonoloto"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
+      "n": 2,
+      "hora": "17:00",
+      "plantilla": "cuenta",
+      "etiqueta": "Último aviso",
+      "titulo": [
+        "Mañana",
+        "es el día"
+      ],
+      "linea1": "Lotería de Navidad (hora canaria)",
+      "linea2": "Desde las 8:00",
+      "foto": "fotos/stories/decimos-pared.jpg",
+      "fotoPos": "center 85%"
+    },
+    {
+      "fecha": "2026-12-22",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "etiqueta": "Hoy es el día",
+      "titulo": [
+        "Hoy se",
+        "sortea"
+      ],
+      "linea1": "Lotería de Navidad",
+      "linea2": "Mucha suerte a todos",
+      "foto": "fotos/stories/decimos.jpg"
+    },
+    {
+      "fecha": "2026-12-22",
+      "n": 2,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "Euromillones",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "19:30"
+    },
+    {
+      "fecha": "2026-12-23",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "como",
+      "titulo": [
+        "¿Ya comprobaste",
+        "tu décimo?"
+      ],
+      "pasos": [
+        "Con tu número, en la web o la app oficial de Loterías y Apuestas del Estado",
+        "O pásate por Lotería El Pescador y te lo miramos"
+      ]
+    },
+    {
+      "fecha": "2026-12-24",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "titulo": [
+        "Feliz",
+        "Nochebuena"
+      ],
+      "texto": "Gracias por compartir la ilusión con nosotros este año",
+      "foto": "fotos/stories/decimos-pared.jpg",
+      "fotoTam": "auto 150%",
+      "fotoPos": "center 100%"
+    },
+    {
+      "fecha": "2026-12-25",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "titulo": [
+        "Feliz",
+        "Navidad"
+      ],
+      "texto": "De parte de todo el equipo de Lotería El Pescador"
+    },
+    {
+      "fecha": "2026-12-26",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 11,
+      "unidad": "días",
+      "linea1": "Sorteo del Niño",
+      "linea2": "Miércoles 6 de enero",
+      "foto": "fotos/stories/terminal.jpg"
+    },
+    {
+      "fecha": "2026-12-27",
+      "n": 1,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "El Gordo",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "20:15"
+    }
+  ]
+}

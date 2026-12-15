@@ -1,0 +1,80 @@
+{
+  "semana": "2027-01-04",
+  "stories": [
+    {
+      "fecha": "2027-01-04",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "semana",
+      "filas": [
+        {
+          "dia": "Lun 4",
+          "juegos": "Primitiva · Bonoloto · Eurodreams"
+        },
+        {
+          "dia": "Mar 5",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Mié 6",
+          "juegos": "Sorteo del Niño",
+          "destacado": true
+        },
+        {
+          "dia": "Mié 6",
+          "juegos": "Bonoloto"
+        },
+        {
+          "dia": "Jue 7",
+          "juegos": "Primitiva · Bonoloto · Eurodreams"
+        },
+        {
+          "dia": "Vie 8",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Sáb 9",
+          "juegos": "Primitiva · Bonoloto"
+        },
+        {
+          "dia": "Dom 10",
+          "juegos": "El Gordo · Bonoloto"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-05",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "etiqueta": "Cuenta atrás",
+      "titulo": [
+        "Mañana,",
+        "el Niño"
+      ],
+      "linea1": "Y el Día de Reyes",
+      "linea2": "¿Ya tienes tu décimo?",
+      "foto": "fotos/stories/terminal.jpg"
+    },
+    {
+      "fecha": "2027-01-05",
+      "n": 2,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "Euromillones",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "19:30"
+    },
+    {
+      "fecha": "2027-01-06",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "titulo": [
+        "Feliz Día",
+        "de Reyes"
+      ],
+      "texto": "Hoy se sortea el Niño, a las 11:00 hora canaria"
+    }
+  ]
+}

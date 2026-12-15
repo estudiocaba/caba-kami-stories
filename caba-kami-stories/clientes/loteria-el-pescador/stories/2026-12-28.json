@@ -1,0 +1,100 @@
+{
+  "semana": "2026-12-28",
+  "stories": [
+    {
+      "fecha": "2026-12-28",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "semana",
+      "filas": [
+        {
+          "dia": "Lun 28",
+          "juegos": "Primitiva · Bonoloto · Eurodreams"
+        },
+        {
+          "dia": "Mar 29",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Mié 30",
+          "juegos": "Bonoloto"
+        },
+        {
+          "dia": "Jue 31",
+          "juegos": "Primitiva · Bonoloto · Eurodreams · L. Nacional"
+        },
+        {
+          "dia": "Vie 1",
+          "juegos": "Euromillones · Bonoloto"
+        },
+        {
+          "dia": "Sáb 2",
+          "juegos": "Primitiva · Bonoloto"
+        },
+        {
+          "dia": "Dom 3",
+          "juegos": "El Gordo · Bonoloto"
+        },
+        {
+          "dia": "Mié 6",
+          "juegos": "Sorteo del Niño",
+          "destacado": true
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-29",
+      "n": 1,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "Euromillones",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "19:30"
+    },
+    {
+      "fecha": "2026-12-30",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 7,
+      "unidad": "días",
+      "linea1": "Sorteo del Niño",
+      "linea2": "Miércoles 6 de enero",
+      "foto": "fotos/stories/terminal.jpg"
+    },
+    {
+      "fecha": "2026-12-31",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "mensaje",
+      "titulo": [
+        "Gracias",
+        "por este 2026"
+      ],
+      "tamTitulo": 96,
+      "texto": "Nos vemos en 2027 en Arguineguín"
+    },
+    {
+      "fecha": "2027-01-02",
+      "n": 1,
+      "hora": "08:00",
+      "plantilla": "cuenta",
+      "arriba": "Faltan",
+      "numero": 4,
+      "unidad": "días",
+      "linea1": "Sorteo del Niño",
+      "linea2": "Miércoles 6 de enero",
+      "foto": "fotos/stories/terminal.jpg"
+    },
+    {
+      "fecha": "2027-01-03",
+      "n": 1,
+      "hora": "17:00",
+      "plantilla": "aviso",
+      "juego": "El Gordo",
+      "foto": "fotos/stories/terminal.jpg",
+      "horaCierre": "20:15"
+    }
+  ]
+}

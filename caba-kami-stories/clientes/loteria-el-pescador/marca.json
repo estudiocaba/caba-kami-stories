@@ -19,8 +19,24 @@
     "texto": "Montserrat"
   },
   "logo": "logo.png",
-  "plantillas": ["sorteo", "portada", "info", "cierre"],
-  "temas": ["Sorteos extraordinarios", "Informativo", "Educacional", "Inspirador a jugar"],
+  "plantillas": [
+    "sorteo",
+    "portada",
+    "info",
+    "cierre",
+    "hoy",
+    "aviso",
+    "cuenta",
+    "semana",
+    "como",
+    "mensaje"
+  ],
+  "temas": [
+    "Sorteos extraordinarios",
+    "Informativo",
+    "Educacional",
+    "Inspirador a jugar"
+  ],
   "reglas": {
     "evitar": {
       "dinero fácil": "la ilusión de jugar",
@@ -43,14 +59,18 @@
   ],
   "cta": "Juega por WhatsApp al 649 52 68 30",
   "voz": "Castellano neutro y cercano, con energía. Mayúsculas en titulares. Se habla de ilusión, tradición y compartir, nunca de dinero como solución.",
-  "musica": ["brillo", "verano"],
+  "musica": [
+    "brillo",
+    "verano"
+  ],
   "stories": {
-    "activo": false,
-    "video": true,
-    "duracion": 8
+    "activo": true,
+    "video": false,
+    "nota": "Varias stories al día, cada una con n y hora (HH:MM, hora canaria). Las de bote las publica aparte el repositorio botes-el-pescador. El plan lo escribe la sesión de stories de Lotería El Pescador: La Escriba no escribe aquí."
   },
   "instagram": {
     "secretoToken": "IG_TOKEN_LOTERIA_EL_PESCADOR",
     "secretoUsuario": "IG_USER_LOTERIA_EL_PESCADOR"
-  }
+  },
+  "lugarStory": "Arguineguín · Gran Canaria"
 }
