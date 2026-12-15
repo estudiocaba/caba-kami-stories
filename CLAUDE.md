@@ -5,6 +5,7 @@
 - Texturas y sonidos: solo los de `texturas/` y `sonidos/`, todos de dominio público y registrados en `caba-kami-stories/LICENCIAS.md`. Si se añade uno nuevo, se registra ahí.
 - Ningún anime ni personaje se descarta por la estética de su imagen.
 - Para retocar el diseño sin volver a consultar AniList: `node src/carrusel/index.js <ficha> --sin-telegram --datos <datos.json de la rama publico>` (igual para `src/reel/index.js`).
+- Hashtags: como máximo 5 por publicación en todas las cuentas, ordenados por importancia y con criterio SEO (ver «Hashtags y SEO» en `caba-kami-stories/VOZ.md`). `src/hashtags.js` corta a 5 al publicar.
 - caba.kami (cuenta propia de prueba) se publica sola: La Mensajera publica en su fecha lo que está en «Para revisar» o «Programado» (decisión de Camila, 9 dic 2026). En las cuentas de clientes solo se publica lo que Camila marca como «Programado».
 
 ## Clientes

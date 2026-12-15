@@ -8,6 +8,12 @@ Fan que sabe, con datos, humor, ironía y un poco de sarcasmo. Castellano neutro
 - El chiste va al final de la frase, seco. Sin explicar el chiste.
 - Frases cortas. Una idea por línea.
 
+## Hashtags y SEO (norma de Camila, 15 dic 2026)
+- Como máximo **5 hashtags** por publicación, en todas las cuentas. El código publica solo los 5 primeros, así que van en orden de importancia.
+- Los 5, en este orden: 1-2 del tema exacto (la serie, el personaje o el evento, por ejemplo #KusuriyaNoHitorigoto), 1-2 del nicho en español (#animeespañol, #animelatino), y 1 de la cuenta (#cabakami). Nada de genéricos vacíos (#instagood, #viral, #fyp).
+- El SEO de Instagram lee sobre todo el texto: la primera línea del copy lleva las palabras que alguien buscaría (nombre de la serie en español y en japonés si se conoce por los dos, temporada, plataforma), dichas con naturalidad. El texto alternativo describe la imagen con esas mismas palabras.
+- Los hashtags repiten palabras clave del copy, no inventan otras.
+
 ## Frases prohibidas (suenan a plantilla o a IA)
 - «Te lo dejo por aquí», «te leo en comentarios», «no te lo puedes perder».
 - «Sin duda», «sin lugar a dudas», «una auténtica joya», «una obra maestra» (salvo que se argumente).

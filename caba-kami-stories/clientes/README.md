@@ -47,7 +47,7 @@ Las fotos pueden ser una ruta dentro de la carpeta del cliente (`fotos/x.jpg`) o
 
 ## Carruseles de clientes
 
-`clientes/<cuenta>/carruseles/<fecha>-<slug>.json`: `{"fecha", "pieza", "diapositivas": [...], "copy", "hashtags", "fuentes", "alt"}`.
+`clientes/<cuenta>/carruseles/<fecha>-<slug>.json`: `{"fecha", "pieza", "diapositivas": [...], "copy", "hashtags", "fuentes", "alt"}`. En `hashtags`, como máximo 5, ordenados por importancia (ver «Hashtags y SEO» en `VOZ.md`); el código publica solo los 5 primeros.
 
 | Tipo | Campos | Para |
 | --- | --- | --- |

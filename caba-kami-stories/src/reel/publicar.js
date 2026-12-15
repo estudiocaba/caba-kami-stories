@@ -7,6 +7,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { graph, findIgUserId } from '../instagram.js';
 import { sendText } from '../telegram.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const config = JSON.parse(readFileSync(new URL('../../config.json', import.meta.url)));
 const env = process.env;
@@ -34,7 +35,7 @@ async function main() {
   const igUserId = env.INSTAGRAM_USER_ID || await findIgUserId(token, config.handle);
   const container = await graph('POST', `/${igUserId}/media`, {
     media_type: 'REELS', video_url: videoUrl, cover_url: coverUrl,
-    caption: `${spec.copy}\n\n${spec.hashtags}`.slice(0, 2200), share_to_feed: 'true',
+    caption: `${spec.copy}\n\n${cincoHashtags(spec.hashtags)}`.slice(0, 2200), share_to_feed: 'true',
   }, token);
 
   for (let i = 0; i < 60; i++) {

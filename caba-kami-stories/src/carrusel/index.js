@@ -13,6 +13,7 @@ import { chromium } from 'playwright-core';
 import { fetchAnime, findCharacter, fetchCharacterByName, imageAsDataUri } from './anilist-media.js';
 import { buildEntrega, buildLista } from './plantilla.js';
 import { sendDocumentGroup, sendText } from '../telegram.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const args = process.argv.slice(2);
 const specPath = args.find(a => !a.startsWith('--'));
@@ -129,7 +130,7 @@ async function main() {
   }
   await browser.close();
 
-  const caption = `${spec.copy}\n\n${spec.hashtags}`;
+  const caption = `${spec.copy}\n\n${cincoHashtags(spec.hashtags)}`;
   writeFileSync(path.join(outDir, 'copy.txt'), `${caption}\n\n— TEXTO ALTERNATIVO —\n${spec.alt ?? ''}\n`);
   console.log(`${n} diapositivas en ${outDir}`);
 

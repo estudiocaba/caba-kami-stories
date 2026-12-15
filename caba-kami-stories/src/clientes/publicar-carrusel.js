@@ -8,6 +8,7 @@ import path from 'node:path';
 import { graph } from '../instagram.js';
 import { sendText } from '../telegram.js';
 import { cargarMarca } from './marca.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const env = process.env;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -37,7 +38,7 @@ try {
     urls.push(url);
   }
   if (!urls.length) throw new Error(`no encuentro las diapositivas de ${nombre} en la rama publico`);
-  const caption = `${ficha.copy}\n\n${ficha.hashtags}`.slice(0, 2200);
+  const caption = `${ficha.copy}\n\n${cincoHashtags(ficha.hashtags)}`.slice(0, 2200);
   let c;
   if (urls.length === 1) {
     // post de una sola imagen (por ejemplo, el de sorteo extraordinario de la lotería)

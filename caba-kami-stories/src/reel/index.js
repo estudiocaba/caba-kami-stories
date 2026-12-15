@@ -17,6 +17,7 @@ import { buildReelLista, PULSOS } from './plantilla.js';
 import { buildReelGrimorio } from './grimorio.js';
 import { renderSfx } from './sfx.js';
 import { sendText } from '../telegram.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const args = process.argv.slice(2);
 const specPath = args.find(a => !a.startsWith('--'));
@@ -178,7 +179,7 @@ async function main() {
 
   // Plan gratuito de ElevenLabs: la publicación tiene que nombrarlo.
   const atribucion = explicativo && spec.voz?.motor === 'elevenlabs' && spec.voz?.atribucion !== false ? '\n\nVoz: ElevenLabs (elevenlabs.io)' : '';
-  const caption = `${spec.copy}${atribucion}\n\n${spec.hashtags}`;
+  const caption = `${spec.copy}${atribucion}\n\n${cincoHashtags(spec.hashtags)}`;
   writeFileSync(path.join(outDir, 'copy.txt'), `${caption}\n\n— AUDIO —\n${explicativo ? 'Vals propio de caba.kami' : 'Lofi propio de caba.kami'}: ${pista}${explicativo ? ' · voz en off sintetizada' : ''}\n`);
   console.log(`Reel de ${dur.toFixed(1)} s en ${mp4}`);
 

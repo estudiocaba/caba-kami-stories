@@ -20,6 +20,7 @@ import { cssEditorial, seccionEditorial } from './editorial.js';
 import { cssLoteria, seccionLoteria } from './loteria.js';
 import { resolverFotos } from './fotos.js';
 import { sendDocumentGroup, sendText } from '../telegram.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const enf = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
@@ -162,7 +163,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     archivos.push(f);
   }
   await browser.close();
-  writeFileSync(path.join(OUT, 'copy.txt'), `${ficha.copy ?? ''}\n\n${ficha.hashtags ?? ''}\n\nFuentes: ${ficha.fuentes ?? '—'}\nTexto alternativo: ${ficha.alt ?? '—'}\n`);
+  writeFileSync(path.join(OUT, 'copy.txt'), `${ficha.copy ?? ''}\n\n${cincoHashtags(ficha.hashtags)}\n\nFuentes: ${ficha.fuentes ?? '—'}\nTexto alternativo: ${ficha.alt ?? '—'}\n`);
   console.log(`${archivos.length} diapositivas en ${OUT}`);
 
   const env = process.env;
@@ -170,7 +171,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     await sendDocumentGroup({ token: env.TELEGRAM_BOT_TOKEN, chatId: env.TELEGRAM_CHAT_ID,
       files: archivos.map(f => ({ name: path.basename(f), data: readFileSync(f) })),
       caption: `${marca.nombre} · ${ficha.fecha} · ${ficha.pieza ?? nombre}` });
-    await sendText({ token: env.TELEGRAM_BOT_TOKEN, chatId: env.TELEGRAM_CHAT_ID, text: `${ficha.copy ?? ''}\n\n${ficha.hashtags ?? ''}` });
+    await sendText({ token: env.TELEGRAM_BOT_TOKEN, chatId: env.TELEGRAM_CHAT_ID, text: `${ficha.copy ?? ''}\n\n${cincoHashtags(ficha.hashtags)}` });
     console.log('Enviado por Telegram');
   }
 }

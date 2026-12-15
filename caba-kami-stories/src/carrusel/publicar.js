@@ -9,6 +9,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { graph, findIgUserId } from '../instagram.js';
 import { sendText } from '../telegram.js';
+import { cincoHashtags } from '../hashtags.js';
 
 const config = JSON.parse(readFileSync(new URL('../../config.json', import.meta.url)));
 const env = process.env;
@@ -49,7 +50,7 @@ async function main() {
   const spec = JSON.parse(readFileSync(specPath, 'utf8'));
   const slug = path.basename(specPath, '.json');
   const token = env.INSTAGRAM_ACCESS_TOKEN;
-  const caption = `${spec.copy}\n\n${spec.hashtags}`.slice(0, 2200);
+  const caption = `${spec.copy}\n\n${cincoHashtags(spec.hashtags)}`.slice(0, 2200);
 
   const urls = await slideUrls(slug);
   if (urls.length < 2) throw new Error(`No encontré las diapositivas JPG de ${slug} en la rama publico. Genera el carrusel antes de publicarlo.`);
