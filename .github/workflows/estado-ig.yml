@@ -1,0 +1,35 @@
+name: Estado de Instagram (para la app)
+
+# Lee el estado del día de cada cuenta (historias activas, publicaciones de hoy, «me gusta», comentarios,
+# seguidores) para la app del Aquelarre. Solo lee: no publica nada. La lanza La Retratista.
+# El repositorio es público: el script solo imprime datos que ya se ven en el perfil.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: caba-kami-stories
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --omit=dev --no-audit --no-fund
+      # Cada cuenta en su paso, cada una solo con sus claves.
+      - name: caba.kami
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: node src/estado-ig.js caba.kami
+      - name: Clientes
+        if: always()
+        env:
+          # Solo las claves de los clientes (nunca las de @caba.kami), igual que publicar-stories.yml.
+          SECRETOS: >-
+            {"IG_TOKEN_ZS_PELUQUEROS": "${{ secrets.IG_TOKEN_ZS_PELUQUEROS }}",
+            "IG_USER_ZS_PELUQUEROS": "${{ secrets.IG_USER_ZS_PELUQUEROS }}",
+            "IG_TOKEN_LOTERIA_EL_PESCADOR": "${{ secrets.IG_TOKEN_LOTERIA_EL_PESCADOR }}",
+            "IG_USER_LOTERIA_EL_PESCADOR": "${{ secrets.IG_USER_LOTERIA_EL_PESCADOR }}"}
+        run: node src/estado-ig.js clientes
