@@ -61,9 +61,18 @@ jobs:
           [ -n "${{ inputs.cuenta }}" ] && ARGS="$ARGS --cuenta ${{ inputs.cuenta }}"
           node src/stories/publicar.js $ARGS
           cd "$DEST"
-          for i in 1 2 3 4 5; do
-            git add -A
-            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Stories publicadas" || break
-            git push -q origin publico && break
-            git pull -q --rebase origin publico || true
+          # Identidad fija en el clon: el reintento (rebase) también necesita firmar el commit.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Stories publicadas" || exit 0
+          # Si otra ejecución guardó a la vez (por ejemplo, la story diaria de anime), se trae lo último y se reintenta.
+          for i in 1 2 3 4 5 6; do
+            git push -q origin publico && exit 0
+            git rebase --abort 2>/dev/null || true
+            git fetch -q --depth 50 origin publico && git rebase -q origin/publico || { git rebase --abort 2>/dev/null; sleep 5; }
+            sleep $((i * 2))
           done
+          # Si no se pudo guardar, el workflow falla: así La Guardiana lo ve y nadie vuelve a publicar lo mismo.
+          echo "::error::Las stories se publicaron, pero no se pudieron anotar en la rama publico."
+          exit 1
