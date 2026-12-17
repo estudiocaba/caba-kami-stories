@@ -1,0 +1,20 @@
+{
+  "semana": "2026-12-28",
+  "tema": "Año nuevo: propósitos que tu sonrisa agradece",
+  "stories": [
+    { "fecha": "2026-12-28", "plantilla": "dato", "etiqueta": "Propósito 2027",
+      "cifra": "3", "unidad": "meses",
+      "texto": "Cada cuánto conviene *cambiar el cepillo*, o antes si las cerdas ya están abiertas: así deja de limpiar bien.",
+      "fuente": "American Dental Association (ADA)" },
+    { "fecha": "2026-12-29", "plantilla": "pregunta", "etiqueta": "Cuéntanos",
+      "pregunta": "¿Cuál es tu *propósito* para tu sonrisa en 2027?",
+      "opciones": ["Usar hilo o interdental cada día", "Menos café, azúcar o tabaco", "Hacerme una revisión"],
+      "pie": "Respóndenos por mensaje y te damos un consejo para cumplirlo 👇" },
+    { "fecha": "2026-12-30", "plantilla": "frase", "etiqueta": "El propósito más fácil",
+      "texto": "Dos minutos, *dos veces al día*. Es el hábito que más agradece tu sonrisa.",
+      "firma": "Validado por la doctora" },
+    { "fecha": "2026-12-31", "plantilla": "frase", "etiqueta": "Nochevieja",
+      "texto": "Gracias por confiarnos tu sonrisa este año. *¡Feliz 2027!*",
+      "firma": "Santana & Martín" }
+  ]
+}

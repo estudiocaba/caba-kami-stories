@@ -1,0 +1,51 @@
+{
+  "nombre": "Santana & Martín · Estética Dental",
+  "handle": "@esteticadental_sm",
+  "colores": {
+    "fondo": "#1E1B18",
+    "texto": "#F5EFE6",
+    "acento": "#B8923C",
+    "suave": "#D8CCBA",
+    "linea": "#3A332C"
+  },
+  "fuentes": {
+    "titulo": "Cormorant Garamond",
+    "texto": "Poppins"
+  },
+  "pesoTitulo": 500,
+  "esquinas": 14,
+  "logo": null,
+  "plantillas": ["frase", "dato", "pregunta", "promo", "foto", "agenda", "cuentaatras"],
+  "reglas": {
+    "evitar": {
+      "vídeo": "video",
+      "gratis": "incluido, sin «gratis» engañoso",
+      "Santa Lucía": "Santalucía",
+      "esteticadentalsm": "WhatsApp o teléfono: la web no se usa",
+      "garantizado": "sin promesas de resultado",
+      "garantizamos": "sin promesas de resultado"
+    },
+    "sinPrecios": false,
+    "sinHorarios": false,
+    "peninsular": false
+  },
+  "prohibido": [
+    "Antes y después o pacientes sin consentimiento escrito específico para redes",
+    "Promesas de resultado, «gratis» engañoso o descuentos que banalicen un tratamiento",
+    "Cuidados posoperatorios sin validar por la doctora",
+    "La web esteticadentalsm.com (caducada): el contacto va a WhatsApp o al 928 338 378",
+    "Reposts de Santalucía Seguros y fondos con texto en diagonal",
+    "Vocabulario peninsular (vosotros, os, vuestro): «ustedes» y «tú» al público"
+  ],
+  "cta": "Escríbenos por WhatsApp · 928 338 378",
+  "voz": "Castellano neutro y cercano, «tú» al público, tono de clínica: educa sin asustar.",
+  "stories": {
+    "activo": false,
+    "hora": "09:30"
+  },
+  "instagram": {
+    "secretoToken": "IG_TOKEN_ESTETICA_DENTAL_SM",
+    "secretoUsuario": "IG_USER_ESTETICA_DENTAL_SM"
+  },
+  "nota": "Alta en el Aquelarre el 17 dic. 2026. Paleta y fuentes de su marca (carbón, crema, dorado #b8923c; Cormorant Garamond + Poppins). Falta el monograma SM en PNG (logo). activo=false hasta que Camila añada los secretos de Instagram y apruebe la primera semana."
+}
