@@ -1,0 +1,23 @@
+{
+  "diseno": "DAHd_ZWybcE",
+  "nota": "Páginas del diseño de Canva «Stories · Santana & Martín Estética Dental». Clínica cerrada del 24 dic al 10 ene; vuelve el 11. Las respuestas salen el mismo día a las 17:00 (pasada de la tarde).",
+  "stories": [
+    { "pagina": 1,  "fecha": "2026-12-21", "hora": "09:30", "tema": "Verdadero o falso: ¿qué turrón es peor?" },
+    { "pagina": 2,  "fecha": "2026-12-21", "hora": "17:00", "tema": "Respuesta: los dos" },
+    { "pagina": 3,  "fecha": "2026-12-22", "tema": "Cerramos por Navidad" },
+    { "pagina": 3,  "fecha": "2026-12-23", "tema": "Cerramos por Navidad (último día)" },
+    { "pagina": 4,  "fecha": "2026-12-24", "tema": "Felices fiestas" },
+    { "pagina": 5,  "fecha": "2026-12-28", "tema": "Dato: cambiar el cepillo cada 3 meses" },
+    { "pagina": 6,  "fecha": "2026-12-29", "tema": "Pregunta: propósito 2027" },
+    { "pagina": 7,  "fecha": "2026-12-30", "tema": "Dos minutos, dos veces al día" },
+    { "pagina": 9,  "fecha": "2026-12-31", "tema": "¡Feliz 2027!" },
+    { "pagina": 8,  "fecha": "2027-01-02", "tema": "Recordatorio: seguimos cerrados" },
+    { "pagina": 10, "fecha": "2027-01-04", "tema": "Dato: 1.000 ppm de flúor" },
+    { "pagina": 11, "fecha": "2027-01-05", "hora": "09:30", "tema": "Pregunta: ¿a qué edad se cepillan solos?" },
+    { "pagina": 13, "fecha": "2027-01-05", "hora": "17:00", "tema": "Respuesta: hasta los 7 u 8 años" },
+    { "pagina": 12, "fecha": "2027-01-06", "tema": "Feliz día de Reyes" },
+    { "pagina": 14, "fecha": "2027-01-07", "tema": "Pregunta a la doctora" },
+    { "pagina": 15, "fecha": "2027-01-08", "tema": "Recordatorio: volvemos el lunes" },
+    { "pagina": 16, "fecha": "2027-01-11", "tema": "Ya estamos de vuelta" }
+  ]
+}

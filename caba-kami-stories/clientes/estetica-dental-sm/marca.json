@@ -2,11 +2,11 @@
   "nombre": "Santana & Martín · Estética Dental",
   "handle": "@esteticadental_sm",
   "colores": {
-    "fondo": "#1E1B18",
-    "texto": "#F5EFE6",
-    "acento": "#B8923C",
-    "suave": "#D8CCBA",
-    "linea": "#3A332C"
+    "fondo": "#F7F3EC",
+    "texto": "#493025",
+    "acento": "#915916",
+    "suave": "#806F63",
+    "linea": "#D9C7A3"
   },
   "fuentes": {
     "titulo": "Cormorant Garamond",
@@ -15,7 +15,15 @@
   "pesoTitulo": 500,
   "esquinas": 14,
   "logo": null,
-  "plantillas": ["frase", "dato", "pregunta", "promo", "foto", "agenda", "cuentaatras"],
+  "plantillas": [
+    "frase",
+    "dato",
+    "pregunta",
+    "promo",
+    "foto",
+    "agenda",
+    "cuentaatras"
+  ],
   "reglas": {
     "evitar": {
       "vídeo": "video",
@@ -41,11 +49,12 @@
   "voz": "Castellano neutro y cercano, «tú» al público, tono de clínica: educa sin asustar.",
   "stories": {
     "activo": false,
-    "hora": "09:30"
+    "origen": "canva",
+    "canva": "DAHd_ZWybcE"
   },
   "instagram": {
     "secretoToken": "IG_TOKEN_ESTETICA_DENTAL_SM",
     "secretoUsuario": "IG_USER_ESTETICA_DENTAL_SM"
   },
-  "nota": "Alta en el Aquelarre el 17 dic. 2026. Paleta y fuentes de su marca (carbón, crema, dorado #b8923c; Cormorant Garamond + Poppins). Falta el monograma SM en PNG (logo). activo=false hasta que Camila añada los secretos de Instagram y apruebe la primera semana."
+  "nota": "Alta en el Aquelarre el 17 dic. 2026. Las stories se diseñan en Canva (diseño DAHd_ZWybcE) con tres plantillas: clara con textura (preguntas y avisos), oscura espresso (datos y respuestas) y con foto (felicitaciones). Se exportan en JPG y se preparan con src/stories/canva.js según clientes/estetica-dental-sm/canva/*.json; stories.yml no las genera. activo=false hasta que Camila añada los secretos de Instagram."
 }
