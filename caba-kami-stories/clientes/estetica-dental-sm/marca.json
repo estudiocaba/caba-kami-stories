@@ -48,7 +48,7 @@
   "cta": "Escríbenos por WhatsApp · 928 338 378",
   "voz": "Castellano neutro y cercano, «tú» al público, tono de clínica: educa sin asustar.",
   "stories": {
-    "activo": false,
+    "activo": true,
     "origen": "canva",
     "canva": "DAHd_ZWybcE"
   },

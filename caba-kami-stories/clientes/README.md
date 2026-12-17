@@ -21,7 +21,7 @@ Si el cliente quiere retocar sus stories a mano (Estética Dental SM), su `marca
 4. Lo que deja en `out/stories/<cuenta>/` se copia a la rama `publico` en `stories/<cuenta>/`, con `semana.json` renombrado a `semana-<semana>.json` (igual que el paso «Guardar en la rama publico» de `stories.yml`).
 5. Desde ahí, todo sigue igual: Programado en Notion → La Mensajera → `publicar-stories.yml`.
 
-Las stories con `hora` solo salen desde 30 minutos antes hasta 3 horas después: una a las 17:00 necesita una pasada de `publicar-stories.yml` por la tarde (La Relojera, 16:57, con `cuenta` = la lista de cuentas separadas por comas).
+Las stories con `hora` solo salen desde 30 minutos antes hasta 3 horas después: una a las 17:00 necesita una pasada de `publicar-stories.yml` por la tarde, hacia las 16:57, con `cuenta` = esa cuenta (o varias separadas por comas). Lotería El Pescador ya no usa esta pasada: sus stories del plan se publican desde estudiocaba/botes-el-pescador.
 
 ## marca.json
 
