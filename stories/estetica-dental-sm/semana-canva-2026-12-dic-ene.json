@@ -1,0 +1,160 @@
+{
+  "cuenta": "estetica-dental-sm",
+  "semana": "canva-2026-12-dic-ene",
+  "diseno": "DAHd_ZWybcE",
+  "stories": [
+    {
+      "fecha": "2026-12-21",
+      "id": "2026-12-21-1",
+      "hora": "09:30",
+      "plantilla": "canva",
+      "pagina": 1,
+      "tema": "Verdadero o falso: ¿qué turrón es peor?",
+      "archivo": "estetica-dental-sm-story-2026-12-21-1.jpg"
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "2026-12-21-2",
+      "hora": "17:00",
+      "plantilla": "canva",
+      "pagina": 2,
+      "tema": "Respuesta: los dos",
+      "archivo": "estetica-dental-sm-story-2026-12-21-2.jpg"
+    },
+    {
+      "fecha": "2026-12-22",
+      "id": "2026-12-22",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 3,
+      "tema": "Cerramos por Navidad",
+      "archivo": "estetica-dental-sm-story-2026-12-22.jpg"
+    },
+    {
+      "fecha": "2026-12-23",
+      "id": "2026-12-23",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 3,
+      "tema": "Cerramos por Navidad (último día)",
+      "archivo": "estetica-dental-sm-story-2026-12-23.jpg"
+    },
+    {
+      "fecha": "2026-12-24",
+      "id": "2026-12-24",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 4,
+      "tema": "Felices fiestas",
+      "archivo": "estetica-dental-sm-story-2026-12-24.jpg"
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "2026-12-28",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 5,
+      "tema": "Dato: cambiar el cepillo cada 3 meses",
+      "archivo": "estetica-dental-sm-story-2026-12-28.jpg"
+    },
+    {
+      "fecha": "2026-12-29",
+      "id": "2026-12-29",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 6,
+      "tema": "Pregunta: propósito 2027",
+      "archivo": "estetica-dental-sm-story-2026-12-29.jpg"
+    },
+    {
+      "fecha": "2026-12-30",
+      "id": "2026-12-30",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 7,
+      "tema": "Dos minutos, dos veces al día",
+      "archivo": "estetica-dental-sm-story-2026-12-30.jpg"
+    },
+    {
+      "fecha": "2026-12-31",
+      "id": "2026-12-31",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 9,
+      "tema": "¡Feliz 2027!",
+      "archivo": "estetica-dental-sm-story-2026-12-31.jpg"
+    },
+    {
+      "fecha": "2027-01-02",
+      "id": "2027-01-02",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 8,
+      "tema": "Recordatorio: seguimos cerrados",
+      "archivo": "estetica-dental-sm-story-2027-01-02.jpg"
+    },
+    {
+      "fecha": "2027-01-04",
+      "id": "2027-01-04",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 10,
+      "tema": "Dato: 1.000 ppm de flúor",
+      "archivo": "estetica-dental-sm-story-2027-01-04.jpg"
+    },
+    {
+      "fecha": "2027-01-05",
+      "id": "2027-01-05-1",
+      "hora": "09:30",
+      "plantilla": "canva",
+      "pagina": 11,
+      "tema": "Pregunta: ¿a qué edad se cepillan solos?",
+      "archivo": "estetica-dental-sm-story-2027-01-05-1.jpg"
+    },
+    {
+      "fecha": "2027-01-05",
+      "id": "2027-01-05-2",
+      "hora": "17:00",
+      "plantilla": "canva",
+      "pagina": 13,
+      "tema": "Respuesta: hasta los 7 u 8 años",
+      "archivo": "estetica-dental-sm-story-2027-01-05-2.jpg"
+    },
+    {
+      "fecha": "2027-01-06",
+      "id": "2027-01-06",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 12,
+      "tema": "Feliz día de Reyes",
+      "archivo": "estetica-dental-sm-story-2027-01-06.jpg"
+    },
+    {
+      "fecha": "2027-01-07",
+      "id": "2027-01-07",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 14,
+      "tema": "Pregunta a la doctora",
+      "archivo": "estetica-dental-sm-story-2027-01-07.jpg"
+    },
+    {
+      "fecha": "2027-01-08",
+      "id": "2027-01-08",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 15,
+      "tema": "Recordatorio: volvemos el lunes",
+      "archivo": "estetica-dental-sm-story-2027-01-08.jpg"
+    },
+    {
+      "fecha": "2027-01-11",
+      "id": "2027-01-11",
+      "hora": null,
+      "plantilla": "canva",
+      "pagina": 16,
+      "tema": "Ya estamos de vuelta",
+      "archivo": "estetica-dental-sm-story-2027-01-11.jpg"
+    }
+  ]
+}
