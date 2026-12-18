@@ -16,12 +16,12 @@
     "cour": "cur"
   },
   "tema": "EL COUR",
-  "etiqueta": "EL GRIMORIO DEL AQUELARRE",
+  "etiqueta": "GRIMORIO Nº 04",
   "titulo": [
     "¿Qué es un *cour*?"
   ],
   "intro": {
-    "voz": "¿Tu anime se cortó en el capítulo 12, justo en lo mejor? No es mala suerte. Tiene nombre: cour.",
+    "voz": "¿Tu anime se cortó en el capítulo 12, justo en lo mejor? Tiene nombre: cour.",
     "fotos": [
       "titan",
       "spy",
@@ -83,7 +83,7 @@
         }
       ],
       "dato": "1 *cour* = 3 meses",
-      "voz": "En Japón, la tele divide el año en cuatro bloques de tres meses. Cada bloque es un cour. Así de simple."
+      "voz": "Japón divide la tele en bloques de tres meses. Cada bloque es un cour."
     },
     {
       "titulo": "¿Cuántos episodios?",
@@ -109,7 +109,7 @@
         }
       ],
       "dato": "12 o 13 episodios",
-      "voz": "Un episodio por semana durante tres meses: salen 12 o 13. Por eso tantos animes mueren en el capítulo 12."
+      "voz": "Un episodio por semana: 12 capítulos. Por eso tantos animes mueren en el 12."
     },
     {
       "titulo": "El *split-cour*",
@@ -137,34 +137,7 @@
         }
       ],
       "dato": "2 *cours* con pausa",
-      "voz": "Y el split-cour es peor: parten la temporada en dos y te dejan meses esperando. El estudio respira. Nosotras sufrimos."
-    },
-    {
-      "titulo": "Ejemplo *fresquito*",
-      "foto": "boticaria",
-      "objeto": {
-        "tipo": "tele",
-        "pantalla": "PARTE 2: ABRIL 2027"
-      },
-      "onomatopeya": "キラッ",
-      "brujas": [
-        {
-          "id": "vidente",
-          "poses": [
-            "senala",
-            "pensar"
-          ]
-        },
-        {
-          "id": "escriba",
-          "poses": [
-            "sorpresa",
-            "triste"
-          ]
-        }
-      ],
-      "dato": "24 episodios en *dos partes*",
-      "voz": "Los diarios de la boticaria: la temporada 3 arrancó en octubre y la segunda parte llega en abril de 2027. A esperar."
+      "voz": "Y el split-cour es peor: la boticaria acaba de cortarse y vuelve en abril."
     }
   ],
   "cierre": {
@@ -173,10 +146,10 @@
       "¿Boticaria o",
       "*Spy x Family*?"
     ],
-    "cta": "GUÁRDALO PARA EL PRÓXIMO PARÓN",
-    "voz": "Ahora tú: ¿qué espera te dolió más, la de la boticaria o la de Spy x Family?"
+    "cta": "SÍGUEME: VIENE EL GRIMORIO Nº 05",
+    "voz": "¿Qué espera te dolió más? Sígueme, que viene otro grimorio."
   },
-  "copy": "¿Tu anime se cortó en el capítulo 12, justo en lo mejor? No es mala suerte: es el cour 🌙\n\nEn Japón la tele divide el año en cuatro bloques de tres meses. Cada bloque es un cour. Con un episodio por semana salen 12 o 13 capítulos, y por eso tantas temporadas mueren en el 12.\n\nEl split-cour es peor: la temporada se parte en dos con meses de pausa en medio. El estudio respira. Nosotras sufrimos. Ejemplo fresquito: la temporada 3 de Los diarios de la boticaria arrancó en octubre y la segunda parte llega en abril de 2027.\n\n¿Qué espera te dolió más: la de la boticaria o la de Spy x Family?",
+  "copy": "¿Tu anime se cortó en el capítulo 12, justo en lo mejor? No es mala suerte: es el cour 🌙\n\nEn Japón la tele divide el año en cuatro bloques de tres meses. Cada bloque es un cour. Con un episodio por semana salen 12 o 13 capítulos, y por eso tantas temporadas mueren en el 12.\n\nEl split-cour es peor: la temporada se parte en dos con meses de pausa en medio. El estudio respira. Nosotras sufrimos. Ejemplo fresquito: la temporada 3 de Los diarios de la boticaria (Kusuriya no Hitorigoto) cerró su primera parte en el capítulo 12 y la segunda llega el 2 de abril de 2027.\n\n¿Qué espera te dolió más: la de la boticaria o la de Spy x Family?\n\nSígueme: cada semana abrimos un grimorio nuevo 🌙",
   "hashtags": "#splitcour #kusuriyanohitorigoto #curiosidadesanime #animeespañol #cabakami",
   "fuentes": "Duración de un cour (tres meses, 12-13 episodios): Anime Corner, Epicstream, Anime News Network. Temporada 3 de Los diarios de la boticaria: octubre de 2026 en Crunchyroll, parte 2 en abril de 2027 (Final Weapon, ANN, fun-japan.jp). Spy x Family, temporada 1 en dos partes (abril y octubre de 2022): ANN.",
   "alt": "Reel en pixel art: brujitas de anime en una torre con un caldero explican qué es un cour. Un espejo mágico pasa portadas de Shingeki no Kyojin, Spy x Family, Mushoku Tensei y Los diarios de la boticaria; luego la Vidente conjura un calendario de cuatro bloques de tres meses, una tira de 12 episodios, unas tijeras que parten una temporada en dos y una tele con la portada de Los diarios de la boticaria. Subtítulos grandes acompañan la voz."

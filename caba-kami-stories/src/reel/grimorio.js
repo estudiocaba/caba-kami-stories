@@ -26,16 +26,17 @@ body{margin:0;background:#000;}
 canvas.px{position:absolute;left:0;top:0;width:1080px;height:1920px;image-rendering:pixelated;}
 .capa{position:absolute;inset:0;}
 .esc{position:absolute;inset:0;display:none;}
-.cab{position:absolute;left:60px;right:60px;top:96px;text-align:center;}
+/* Zona segura de Reels (1080×1920): arriba ~250 px y abajo ~350 px los tapa Instagram, y a la derecha su columna de botones. */
+.cab{position:absolute;left:60px;right:60px;top:250px;text-align:center;}
 .cab .num{display:inline-block;font-family:var(--dato);font-size:26px;letter-spacing:.12em;color:var(--luna);background:var(--vino);padding:8px 16px 6px;}
 .cab h2{margin:16px 0 0;font-family:var(--display);font-weight:400;font-size:84px;line-height:1;color:var(--luna);}
 .cab h2 em{font-style:italic;color:var(--plata);}
 .etq.izq{transform-origin:0 50%;text-align:left;}
 .etq{position:absolute;transform:translate(-50%,-50%);font-family:var(--dato);color:var(--luna);white-space:nowrap;text-align:center;letter-spacing:.04em;opacity:0;}
-.sticker{position:absolute;left:50%;top:1290px;transform:translateX(-50%) rotate(-3deg);background:var(--luna);color:var(--noche);font-family:var(--display);font-size:62px;line-height:1;padding:16px 34px 14px;white-space:nowrap;box-shadow:8px 8px 0 var(--vino);opacity:0;}
+.sticker{position:absolute;left:50%;top:1150px;transform:translateX(-50%) rotate(-3deg);background:var(--luna);color:var(--noche);font-family:var(--display);font-size:62px;line-height:1;padding:16px 34px 14px;white-space:nowrap;box-shadow:8px 8px 0 var(--vino);opacity:0;}
 .sticker em{font-style:italic;color:var(--vino);}
 .ono{position:absolute;font-family:var(--kanji);font-weight:700;font-size:136px;line-height:1;color:var(--luna);-webkit-text-stroke:10px var(--vino);paint-order:stroke fill;opacity:0;white-space:nowrap;}
-.subs{position:absolute;left:70px;right:70px;top:1440px;height:250px;}
+.subs{position:absolute;left:80px;right:170px;top:1290px;height:240px;}
 .subs .chunk{position:absolute;left:0;right:0;top:50%;text-align:center;font-family:var(--texto);font-weight:700;font-size:74px;line-height:1.12;color:var(--luna);text-shadow:0 6px 0 #000,0 0 24px rgba(0,0,0,.8);opacity:0;transform-origin:50% 50%;}
 .subs .p{display:inline-block;margin:0 .1em;}
 .subs .p.ahora{color:var(--vino-vivo);}
@@ -113,15 +114,15 @@ export function buildReelGrimorio(spec, imgs = {}, bpm = 96, voces = {}) {
     const subs = subtitulos(p.voz);
     if (p.tipo === 'intro') return `<div class="esc" data-in="${p.t0}" data-out="${p.t1}">
       <div class="cab" data-golpe="0.05"><div class="num">${spec.etiqueta ?? 'EL GRIMORIO DEL AQUELARRE'}</div><h2>${(spec.titulo ?? []).map(enfasis).join(' ')}</h2></div>
-      <div class="ono" data-ono="0.1" style="right:50px;top:620px;transform:rotate(8deg)">${spec.intro?.onomatopeya ?? 'ゴゴゴ'}</div>
+      <div class="ono" data-ono="0.1" style="right:150px;top:640px;transform:rotate(8deg)">${spec.intro?.onomatopeya ?? 'ゴゴゴ'}</div>
       ${subs}</div>`;
     if (p.tipo === 'cierre') return `<div class="esc" data-in="${p.t0}" data-out="${p.t1 + 1}">
-      <div class="titulo" style="top:330px" data-golpe="${p.t0 + .1}">
+      <div class="titulo" style="top:420px" data-golpe="${p.t0 + .1}">
         <div class="sup">${spec.cierre.etiqueta ?? 'TU TURNO'}</div>
         <h1>${spec.cierre.pregunta.map(enfasis).join('<br>')}</h1>
         <div class="cta">${spec.cierre.cta ?? ''}</div>
       </div>
-      <div style="position:absolute;left:0;right:0;top:1290px;display:flex;justify-content:center;align-items:center;gap:30px">
+      <div style="position:absolute;left:0;right:110px;top:1140px;display:flex;justify-content:center;align-items:center;gap:30px">
         <div data-golpe="${p.t0 + .9}" style="font-family:var(--display);font-style:italic;font-size:84px;opacity:0">caba<span style="color:var(--vino-vivo)">.</span>kami</div>
         ${sello(p.golpe - .32)}
       </div>
@@ -133,7 +134,7 @@ export function buildReelGrimorio(spec, imgs = {}, bpm = 96, voces = {}) {
     return `<div class="esc" data-in="${p.t0}" data-out="${p.t1}">
       <div class="cab" data-golpe="${p.t0 + .02}"><div class="num">LECCIÓN ${String(p.i + 1).padStart(2, '0')}${spec.tema ? ` · ${spec.tema}` : ''}</div><h2>${enfasis(e.titulo ?? '')}</h2></div>
       ${etqs}
-      <div class="ono" data-ono="${p.conjuro + .02}" style="${p.i % 2 ? 'left' : 'right'}:60px;top:${p.i % 2 ? 330 : 360}px;transform:rotate(${p.i % 2 ? -8 : 8}deg)">${ono}</div>
+      <div class="ono" data-ono="${p.conjuro + .02}" style="${p.i % 2 ? 'left:60px' : 'right:150px'};top:${p.i % 2 ? 440 : 470}px;transform:rotate(${p.i % 2 ? -8 : 8}deg)">${ono}</div>
       ${e.dato ? `<div class="sticker" data-golpe="${p.conjuro + .9}">${enfasis(e.dato)}</div>` : ''}
       ${subs}</div>`;
   }).join('\n');
