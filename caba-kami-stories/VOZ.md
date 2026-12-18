@@ -30,7 +30,10 @@ Fan que sabe, con datos, humor, ironía y un poco de sarcasmo. Castellano neutro
 
 ## Voz en off (reels del grimorio)
 - La Vidente habla como la cuenta: cercana, con un punto irónico, frases cortas que se entienden al oído.
-- Una idea por escena, 30 palabras como máximo. Los números, escritos con letras si la voz los lee mal.
+- Duración objetivo: 20–25 segundos (norma de Camila, 18 dic 2026: el del isekai se veía de media solo 11 s). Intro + 3 escenas como máximo + cierre, unas 65 palabras de voz en total: 15–18 por escena, una idea por escena. Los números, escritos con letras si la voz los lee mal.
+- Son una serie numerada: `etiqueta` = «GRIMORIO Nº X» (Nº 01 fue el del isekai, 17/12; el siguiente número continúa el último preparado).
+- El cierre invita a seguir: la voz termina con algo como «Sígueme, que viene otro grimorio» y el `cta` anuncia el siguiente («SÍGUEME: VIENE EL GRIMORIO Nº X+1»). El copy también.
+- Todo lo importante va dentro de la zona segura de Reels: la plantilla ya lo coloca; no metas textos largos en `titulo` ni en `dato` (máximo unas 20 letras).
 - Las palabras japonesas o inventadas van en `pronunciacion` para que la voz no las lea en inglés.
 - Ritmo de redes: la primera frase es el gancho (una pregunta o una queja que el público ya tuvo), nunca «Abran el grimorio» ni un saludo.
 - Si una palabra sale con el acento mal puesto, se añade en `pronunciacion` con tilde de apoyo («abran» → «ábran»). Los subtítulos siguen mostrando el texto bien escrito.
