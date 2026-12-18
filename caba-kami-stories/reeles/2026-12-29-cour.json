@@ -7,7 +7,7 @@
   "voz": {
     "motor": "edge",
     "voz": "es-MX-DaliaNeural",
-    "velocidad": "+4%",
+    "velocidad": "+14%",
     "tono": "+2Hz"
   },
   "pronunciacion": {
@@ -21,7 +21,7 @@
     "¿Qué es un *cour*?"
   ],
   "intro": {
-    "voz": "¿Tu anime se cortó en el capítulo 12, justo en lo mejor? Tiene nombre: cour.",
+    "voz": "¿Tu anime se cortó en el capítulo 12? Tiene nombre: cour.",
     "fotos": [
       "titan",
       "spy",
@@ -83,7 +83,7 @@
         }
       ],
       "dato": "1 *cour* = 3 meses",
-      "voz": "Japón divide la tele en bloques de tres meses. Cada bloque es un cour."
+      "voz": "Japón divide la tele en bloques de tres meses: cada uno es un cour."
     },
     {
       "titulo": "¿Cuántos episodios?",
@@ -109,7 +109,7 @@
         }
       ],
       "dato": "12 o 13 episodios",
-      "voz": "Un episodio por semana: 12 capítulos. Por eso tantos animes mueren en el 12."
+      "voz": "Un episodio por semana, doce semanas: por eso tantos mueren en el 12."
     },
     {
       "titulo": "El *split-cour*",
@@ -137,7 +137,7 @@
         }
       ],
       "dato": "2 *cours* con pausa",
-      "voz": "Y el split-cour es peor: la boticaria acaba de cortarse y vuelve en abril."
+      "voz": "El split-cour es peor: la Boticaria se cortó y vuelve en abril."
     }
   ],
   "cierre": {
