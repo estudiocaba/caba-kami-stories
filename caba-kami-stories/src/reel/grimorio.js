@@ -47,7 +47,8 @@ canvas.px{position:absolute;left:0;top:0;width:1080px;height:1920px;image-render
 .titulo .cta{margin-top:30px;font-family:var(--dato);font-size:30px;letter-spacing:.1em;color:var(--plata);}
 `;
 
-const aPulsos = (seg, b, min) => Math.max(min, Math.ceil(seg / b)) * b;
+// Redondea a medio pulso (mínimo «min» pulsos) para que el reel no se alargue de más.
+const aPulsos = (seg, b, min) => Math.max(min * b, Math.ceil(seg / (b / 2)) * (b / 2));
 
 // Subtítulos: grupos de hasta 3 palabras (o unas 18 letras), cortando en la puntuación.
 function grupos(palabras = []) {
@@ -89,7 +90,7 @@ export function buildReelGrimorio(spec, imgs = {}, bpm = 96, voces = {}) {
   // LECCIONES
   spec.escenas.forEach((e, i) => {
     const v = voces.escenas?.[i];
-    const d = aPulsos(ENTRADA + (v?.dur ?? 3.5) + .3, b, 4);
+    const d = aPulsos(ENTRADA + (v?.dur ?? 3.5) + .2, b, 4);
     const conjuro = t + .12;
     partes.push({ tipo: 'escena', i, t0: t, t1: t + d, conjuro, voz: v ? { t: t + ENTRADA, ...v } : null, e,
       objeto: e.objeto, brujas: e.brujas, foto: e.foto });
@@ -101,7 +102,7 @@ export function buildReelGrimorio(spec, imgs = {}, bpm = 96, voces = {}) {
 
   // CIERRE
   const vc = voces.cierre;
-  const dCierre = aPulsos(.3 + (vc?.dur ?? 2.2) + 1.6, b, 5);
+  const dCierre = aPulsos(.3 + (vc?.dur ?? 2.2) + 1.0, b, 4);
   const golpe = t + Math.max(1.2, .3 + (vc?.dur ?? 2) + .2);
   partes.push({ tipo: 'cierre', t0: t, t1: t + dCierre, voz: vc ? { t: t + .3, ...vc } : null, golpe,
     brujas: [{ id: 'vidente', poses: ['celebra'] }, { id: spec.cierre?.bruja ?? 'mensajera', poses: ['celebra'] }] });
@@ -353,7 +354,8 @@ function objeto(o, t, p, tc, fotoClave) {
   switch (o.tipo) {
     case 'espejo': {
       // Espejo mágico ojival: van pasando portadas de anime
-      const fw = 70, fh = 92, x0 = cx - fw / 2, y0 = cy - fh / 2 - 2, r = .75 * fw, rise = Math.sqrt(r * r - (r - fw / 2) ** 2);
+      // Más bajo y pequeño que antes: el título de la intro ocupa la franja de arriba (zona segura de Reels).
+      const fw = 52, fh = 66, x0 = cx - fw / 2, y0 = 70, r = .75 * fw, rise = Math.sqrt(r * r - (r - fw / 2) ** 2);
       const borde = y => y < rise ? r - Math.sqrt(Math.max(0, r * r - (rise - y) ** 2)) : 0;
       ctx.save(); ctx.beginPath();
       for (let y = 0; y < fh; y++) ctx.rect(x0 + borde(y), y0 + y, fw - 2 * borde(y), 1);
