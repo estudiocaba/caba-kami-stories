@@ -31,5 +31,7 @@ jobs:
             {"IG_TOKEN_ZS_PELUQUEROS": "${{ secrets.IG_TOKEN_ZS_PELUQUEROS }}",
             "IG_USER_ZS_PELUQUEROS": "${{ secrets.IG_USER_ZS_PELUQUEROS }}",
             "IG_TOKEN_LOTERIA_EL_PESCADOR": "${{ secrets.IG_TOKEN_LOTERIA_EL_PESCADOR }}",
-            "IG_USER_LOTERIA_EL_PESCADOR": "${{ secrets.IG_USER_LOTERIA_EL_PESCADOR }}"}
+            "IG_USER_LOTERIA_EL_PESCADOR": "${{ secrets.IG_USER_LOTERIA_EL_PESCADOR }}",
+            "IG_TOKEN_ESTETICA_DENTAL_SM": "${{ secrets.IG_TOKEN_ESTETICA_DENTAL_SM }}",
+            "IG_USER_ESTETICA_DENTAL_SM": "${{ secrets.IG_USER_ESTETICA_DENTAL_SM }}"}
         run: node src/estado-ig.js clientes
