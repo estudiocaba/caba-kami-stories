@@ -1,0 +1,166 @@
+{
+  "pieza": "Explicativo: ¿por qué en Japón la Navidad es de pareja y de pollo frito?",
+  "fecha": "2026-12-25",
+  "plantilla": "explicativo",
+  "musica": "hechizo",
+  "narradora": "VIDENTE",
+  "voz": {
+    "motor": "edge",
+    "voz": "es-MX-DaliaNeural",
+    "velocidad": "+14%",
+    "tono": "+2Hz"
+  },
+  "pronunciacion": {
+    "KFC": "ka efe ce",
+    "Kentucky": "kentáki"
+  },
+  "tema": "NAVIDAD EN JAPÓN",
+  "etiqueta": "GRIMORIO Nº 02",
+  "titulo": [
+    "¿Navidad *en pareja*?"
+  ],
+  "intro": {
+    "voz": "¿Por qué en el anime la Navidad es una cita con pollo frito?",
+    "fotos": [
+      "toradora",
+      "kaguya",
+      "godfathers",
+      "yurionice"
+    ],
+    "onomatopeya": "キラッ",
+    "brujas": [
+      {
+        "id": "vidente",
+        "poses": [
+          "varita",
+          "pensar"
+        ]
+      }
+    ]
+  },
+  "fotos": {
+    "toradora": {
+      "anime": {
+        "busqueda": "Toradora!",
+        "anio": 2008
+      }
+    },
+    "kaguya": {
+      "anime": {
+        "busqueda": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai"
+      }
+    },
+    "godfathers": {
+      "anime": {
+        "busqueda": "Tokyo Godfathers"
+      }
+    },
+    "yurionice": {
+      "anime": {
+        "busqueda": "Yuri!!! on Ice",
+        "anio": 2016
+      }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Pareja, *no familia*",
+      "objeto": {
+        "tipo": "calendario",
+        "etiquetas": [
+          "22",
+          "23",
+          "24",
+          "25"
+        ],
+        "marca": 2,
+        "numeros": false
+      },
+      "onomatopeya": "ドキッ",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        },
+        {
+          "id": "mensajera",
+          "poses": [
+            "parado",
+            "sorpresa"
+          ]
+        }
+      ],
+      "dato": "Nochebuena = *cita*",
+      "voz": "En Japón el veinticinco ni es festivo. Nochebuena se vive como un San Valentín."
+    },
+    {
+      "titulo": "El *pollo frito*",
+      "objeto": {
+        "tipo": "estudio",
+        "letrero": "KFC · 1974"
+      },
+      "onomatopeya": "ジャーン",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "celebra"
+          ]
+        },
+        {
+          "id": "cronista",
+          "poses": [
+            "pensar",
+            "celebra"
+          ]
+        }
+      ],
+      "dato": "Desde *1974*",
+      "voz": "En 1974, KFC lanzó «Kentucky por Navidad». Y Japón le hizo caso."
+    },
+    {
+      "titulo": "Y en *el anime*",
+      "objeto": {
+        "tipo": "tele",
+        "pantalla": "24 DIC · NOCHEBUENA"
+      },
+      "foto": "toradora",
+      "onomatopeya": "ドン！",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        },
+        {
+          "id": "escriba",
+          "poses": [
+            "sorpresa",
+            "llora"
+          ]
+        }
+      ],
+      "dato": "Luces y *confesiones*",
+      "voz": "Por eso en el anime, Nochebuena trae luces, citas y alguna confesión."
+    }
+  ],
+  "cierre": {
+    "etiqueta": "¿QUÉ PLAN ELIGES?",
+    "pregunta": [
+      "¿Cita en Nochebuena",
+      "o *pollo frito*?"
+    ],
+    "cta": "SÍGUEME: VIENE EL GRIMORIO Nº 03",
+    "voz": "¿Cita o pollo frito? Sígueme, que viene otro grimorio."
+  },
+  "copy": "¿Por qué en el anime la Navidad en Japón es cita romántica y cubo de pollo frito? Tiene explicación 🌙\n\nEn Japón el 25 de diciembre no es festivo: casi todo el mundo trabaja y lo grande pasa el 24. Y la Nochebuena funciona como un segundo San Valentín, la noche de salir en pareja.\n\nLo del pollo es marketing de manual: en 1974 KFC lanzó su campaña «Kentucky por Navidad» y se quedó para siempre. Hoy el 24 de diciembre es su día con más movimiento del año.\n\nPor eso Toradora!, Kaguya-sama o Yuri!!! on Ice tienen su Nochebuena de luces, citas y alguna confesión.\n\n¿Cita en Nochebuena o pollo frito en el sofá?\n\nSígueme: cada semana abrimos un grimorio nuevo 🌙",
+  "hashtags": "#navidadenjapon #toradora #curiosidadesanime #animeespañol #cabakami",
+  "fuentes": "El 25 de diciembre no es festivo en Japón y la Nochebuena se vive como San Valentín, en pareja: The Japan Times (18/12/2024, https://www.japantimes.co.jp/life/2024/12/18/lifestyle/christmas-eve-date-japan-relationships) y CNN (24/12/2024, vía KRDO). Campaña de KFC «Kentucky for Christmas» desde 1974 y el 24 de diciembre como su día más concurrido del año: KFC Global (https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/) y Smithsonian Magazine. Episodios y películas navideñas: Toradora! (episodio 19), Kaguya-sama: The First Kiss That Never Ends, Yuri!!! on Ice (episodio 10) y Tokyo Godfathers (Nochebuena): Sportskeeda y Popverse.",
+  "alt": "Reel en pixel art: brujitas de anime en una torre con un caldero explican por qué en Japón la Navidad es de pareja y de pollo frito. Un espejo mágico pasa portadas de Toradora!, Kaguya-sama, Tokyo Godfathers y Yuri!!! on Ice; luego un calendario marca el 24 de diciembre, un letrero de KFC 1974 y una tele con la portada de Toradora! en Nochebuena. Subtítulos grandes acompañan la voz."
+}

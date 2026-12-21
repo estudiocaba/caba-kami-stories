@@ -1,0 +1,176 @@
+{
+  "pieza": "Explicativo: ¿por qué el anime se estrena por temporadas?",
+  "fecha": "2026-12-27",
+  "plantilla": "explicativo",
+  "musica": "caldero",
+  "narradora": "VIDENTE",
+  "voz": {
+    "motor": "edge",
+    "voz": "es-MX-DaliaNeural",
+    "velocidad": "+14%",
+    "tono": "+2Hz"
+  },
+  "pronunciacion": {
+    "Mashle": "máshle",
+    "Dengeki Daisy": "denguéki déisi",
+    "Sakamoto Days": "sakamóto déis"
+  },
+  "tema": "LAS TEMPORADAS",
+  "etiqueta": "GRIMORIO Nº 03",
+  "titulo": [
+    "¿Por qué *en enero*?"
+  ],
+  "intro": {
+    "voz": "¿Por qué todos los animes nuevos llegan a la vez en enero?",
+    "fotos": [
+      "mashle",
+      "daisy",
+      "sakamoto",
+      "medaka"
+    ],
+    "onomatopeya": "ゴゴゴ",
+    "brujas": [
+      {
+        "id": "vidente",
+        "poses": [
+          "varita",
+          "pensar"
+        ]
+      }
+    ]
+  },
+  "fotos": {
+    "mashle": {
+      "anime": {
+        "busqueda": "Mashle",
+        "anio": 2027
+      }
+    },
+    "daisy": {
+      "anime": {
+        "busqueda": "Dengeki Daisy",
+        "anio": 2027
+      }
+    },
+    "sakamoto": {
+      "anime": {
+        "busqueda": "Sakamoto Days",
+        "anio": 2027
+      }
+    },
+    "medaka": {
+      "anime": {
+        "busqueda": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+        "anio": 2027
+      }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Cuatro *temporadas*",
+      "objeto": {
+        "tipo": "calendario",
+        "etiquetas": [
+          "ENE",
+          "ABR",
+          "JUL",
+          "OCT"
+        ],
+        "marca": 0
+      },
+      "onomatopeya": "ドン！",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        }
+      ],
+      "dato": "Invierno = *enero*",
+      "voz": "La tele japonesa renueva su parrilla en enero, abril, julio y octubre."
+    },
+    {
+      "titulo": "Todo *en bloque*",
+      "objeto": {
+        "tipo": "tele",
+        "pantalla": "PARRILLA NUEVA"
+      },
+      "foto": "mashle",
+      "onomatopeya": "ジャーン",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "celebra"
+          ]
+        },
+        {
+          "id": "mensajera",
+          "poses": [
+            "pensar",
+            "sorpresa"
+          ]
+        }
+      ],
+      "dato": "Todo *a la vez*",
+      "voz": "Los huecos se renuevan todos juntos, así que los estrenos también llegan en bloque."
+    },
+    {
+      "titulo": "Enero *2027*",
+      "objeto": {
+        "tipo": "ranking",
+        "titulo": "ESTRENOS · ENERO",
+        "filas": [
+          {
+            "texto": "9 · MASHLE T3",
+            "largo": 0.8
+          },
+          {
+            "texto": "9 · DENGEKI DAISY",
+            "largo": 0.8
+          },
+          {
+            "texto": "18 · SAKAMOTO DAYS T2",
+            "largo": 1,
+            "destacado": true
+          }
+        ]
+      },
+      "onomatopeya": "キラッ",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        },
+        {
+          "id": "cronista",
+          "poses": [
+            "parado",
+            "celebra"
+          ]
+        }
+      ],
+      "dato": "Apunta *las fechas*",
+      "voz": "Este enero: Mashle y Dengeki Daisy el nueve, y Sakamoto Days el dieciocho."
+    }
+  ],
+  "cierre": {
+    "etiqueta": "¿CUÁL ESPERAS TÚ?",
+    "pregunta": [
+      "¿Mashle, Daisy",
+      "o *Sakamoto*?"
+    ],
+    "cta": "SÍGUEME: VIENE EL GRIMORIO Nº 04",
+    "voz": "¿Cuál esperas tú? Sígueme, que viene otro grimorio."
+  },
+  "copy": "¿Por qué todos los animes nuevos llegan a la vez en enero? Culpa de la tele japonesa 🌙\n\nEn Japón la parrilla se renueva cuatro veces al año: enero, abril, julio y octubre. Esas son las temporadas de anime (invierno, primavera, verano y otoño), y cuando cambian, los estrenos entran todos juntos.\n\nLa temporada de invierno 2027 ya tiene fechas:\n· 9 de enero: Mashle T3 y Dengeki Daisy (Crunchyroll)\n· 18 de enero: Sakamoto Days T2 (Netflix)\n\n¿Mashle, Dengeki Daisy o Sakamoto Days?\n\nSígueme: el martes abrimos el grimorio Nº 04 y te cuento por qué tu anime se corta en el capítulo 12 🌙",
+  "hashtags": "#animeinvierno2027 #sakamotodays #estrenosanime #animeespañol #cabakami",
+  "fuentes": "Las cuatro temporadas de anime empiezan en enero, abril, julio y octubre por la parrilla trimestral de la tele japonesa: AV Club (Anime Seasons Explained) y AnimeNation (Ask John: What Are TV Seasons Like In Japan?). Mashle T3 y Dengeki Daisy, 9 de enero de 2027 en Crunchyroll: Noisy Pixel (15/12/2026, https://noisypixel.net/crunchyroll-winter-2027-anime-lineup-premiere-dates-english-dubs/) y LevelUp (15/12/2026). Sakamoto Days T2, 18 de enero de 2027 en Netflix: Espinof (19/11/2026) y What's on Netflix (1/12/2026).",
+  "alt": "Reel en pixel art: brujitas de anime en una torre con un caldero explican por qué el anime se estrena por temporadas. Un espejo mágico pasa portadas de Mashle, Dengeki Daisy, Sakamoto Days y Medaka Kuroiwa; luego un calendario marca enero, abril, julio y octubre, una tele anuncia la parrilla nueva y una lista muestra los estrenos de enero de 2027. Subtítulos grandes acompañan la voz."
+}
