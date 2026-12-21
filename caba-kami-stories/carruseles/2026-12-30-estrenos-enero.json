@@ -1,0 +1,162 @@
+{
+  "pieza": "Estrenos de enero que tienen que estar en tu lista",
+  "fecha": "2026-12-30",
+  "plantilla": "lista",
+  "pilar": "estrenos",
+  "portada": {
+    "etiqueta": "INVIERNO 2027 · ESTRENOS",
+    "banda": "ESTRENOS",
+    "sobretitulo": "TEMPORADA DE INVIERNO 2027",
+    "titulo": [
+      "Lo que llega",
+      "en *enero*"
+    ],
+    "bajada": "seis estrenos con fecha, plataforma y motivo"
+  },
+  "portadaDe": 5,
+  "items": [
+    {
+      "nombre": "Medaka Kuroiwa",
+      "subtitulo": "TEMPORADA 2 · ROM-COM",
+      "anime": {
+        "busqueda": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+        "anio": 2027
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "5 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "El chico inmune a los encantos de la protagonista. <b>Husbando en modo avión.</b>",
+      "fuente": "FUENTE: CRUNCHYROLL VÍA NOISY PIXEL"
+    },
+    {
+      "nombre": "Bride of the Barrier Master",
+      "subtitulo": "FANTASÍA ROMÁNTICA · NUEVA",
+      "anime": {
+        "busqueda": "Bride of the Barrier Master"
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "6 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Netflix"
+        ]
+      ],
+      "comentario": "Ya la comparan con My Happy Marriage. <b>Y trae un jefe de clan buscando esposa.</b>",
+      "fuente": "FUENTE: WHAT'S ON NETFLIX"
+    },
+    {
+      "nombre": "The Guy She Was Interested In",
+      "subtitulo": "…WASN'T A GUY AT ALL · CLOVERWORKS",
+      "anime": {
+        "busqueda": "The Guy She Was Interested In Wasn't a Guy at All"
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "8 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ],
+        [
+          "OPENING",
+          "«Breed», de Nirvana"
+        ]
+      ],
+      "comentario": "Yuri de CloverWorks con grunge de opening. <b>Saca la camisa de cuadros.</b>",
+      "fuente": "FUENTE: DA VINCI WEB · LEVELUP"
+    },
+    {
+      "nombre": "Mashle",
+      "subtitulo": "TEMPORADA 3",
+      "anime": {
+        "busqueda": "Mashle",
+        "anio": 2027
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "9 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "El único mago que lo resuelve todo a bíceps. <b>Y con profiteroles.</b>",
+      "fuente": "FUENTE: CRUNCHYROLL VÍA NOISY PIXEL"
+    },
+    {
+      "nombre": "Dengeki Daisy",
+      "subtitulo": "SHOUJO · NUEVA",
+      "anime": {
+        "busqueda": "Dengeki Daisy",
+        "anio": 2027
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "9 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "Shoujo de los de antes, con Kurosaki de husbando. <b>Tardó, pero llegó.</b>",
+      "fuente": "FUENTE: CRUNCHYROLL VÍA NOISY PIXEL · LEVELUP"
+    },
+    {
+      "nombre": "Sakamoto Days",
+      "subtitulo": "TEMPORADA 2",
+      "anime": {
+        "busqueda": "Sakamoto Days",
+        "anio": 2027
+      },
+      "filas": [
+        [
+          "ESTRENO",
+          "18 de enero"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Netflix"
+        ],
+        [
+          "OJO",
+          "Japón ve 2 capítulos; el resto, 1",
+          "vino-vivo"
+        ]
+      ],
+      "comentario": "Una semana de spoilers asegurada. <b>Silencia las redes.</b>",
+      "fuente": "FUENTE: ESPINOF · WHAT'S ON NETFLIX"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Mashle o",
+      "*Sakamoto Days*?"
+    ],
+    "texto": "Fechas de estreno en Crunchyroll y Netflix. Guárdalo para que no te pille el día 9."
+  },
+  "copy": "Estrenos de anime de enero de 2027, con fecha y plataforma: Mashle T3, Sakamoto Days T2, Dengeki Daisy y tres más para la temporada de invierno 🌙\n\n· 5 de enero: Medaka Kuroiwa T2 (Crunchyroll). El chico inmune a los encantos, segunda ronda.\n· 6 de enero: Bride of the Barrier Master (Netflix). Fantasía romántica que ya comparan con My Happy Marriage.\n· 8 de enero: The Guy She Was Interested In Wasn't a Guy at All (Crunchyroll). CloverWorks y «Breed» de Nirvana de opening.\n· 9 de enero: Mashle T3 y Dengeki Daisy (Crunchyroll).\n· 18 de enero: Sakamoto Days T2 (Netflix). En Japón salen dos capítulos ese día y en el resto del mundo uno: semana de spoilers.\n\n¿Mashle o Sakamoto Days? Solo vale una para el primer finde.",
+  "hashtags": "#estrenosanime #animeinvierno2027 #mashle #animeespañol #cabakami",
+  "fuentes": [
+    "Lista de invierno 2027 de Crunchyroll con fechas: Medaka Kuroiwa T2 (5/1), The Guy She Was Interested In Wasn't a Guy at All (8/1), MASHLE T3 y Dengeki Daisy (9/1): Noisy Pixel, 15/12/2026 (https://noisypixel.net/crunchyroll-winter-2027-anime-lineup-premiere-dates-english-dubs/). Títulos con doblaje latino en Crunchyroll, entre ellos Dengeki Daisy (9/1), The Guy She Was Interested In (8/1) y Mashle: LevelUp, 15/12/2026 (https://www.levelup.com/noticias/crunchyroll-recibira-13-animes-con-doblaje-al-espanol-latino-a-inicios-de-2027-incluido-la-adaptacion-animada-de-un-videojuego-muy-querido/)",
+    "Bride of the Barrier Master (6/1) y Sakamoto Days T2 (18/1) en Netflix: What's on Netflix, 1/12/2026 (https://www.whats-on-netflix.com/news/anime/netflix-anime-january-2027-release-dates/)",
+    "Sakamoto Days T2: 18/1/2027 en Netflix; en Japón dos episodios ese día y en el resto del mundo uno: Espinof, 19/11/2026 (https://www.espinof.com/anime/vuelve-anime-exitoso-netflix-temporada-2-sakamoto-days-ficha-su-fecha-estreno-viene-nueva-polemica)",
+    "The Guy She Was Interested In: CloverWorks, dirige Masashi Ishihama, opening «Breed» de Nirvana: Da Vinci Web (https://ddnavi.com/article/1408659/a/)"
+  ],
+  "alt": "Carrusel de ocho diapositivas en negro, gris humo y plata con los estrenos de anime de enero de 2027: Medaka Kuroiwa T2, Bride of the Barrier Master, The Guy She Was Interested In Wasn't a Guy at All, Mashle T3, Dengeki Daisy y Sakamoto Days T2, cada uno con su póster oficial en un arco gótico, su fecha de estreno y su plataforma (Crunchyroll o Netflix)."
+}

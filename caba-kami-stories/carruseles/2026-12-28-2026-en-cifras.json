@@ -1,0 +1,128 @@
+{
+  "pieza": "Tu 2026 en anime: el año en cifras",
+  "fecha": "2026-12-28",
+  "plantilla": "lista",
+  "pilar": "datos",
+  "portada": {
+    "etiqueta": "DATOS Y RANKINGS · 2026",
+    "banda": "DATOS Y RANKINGS",
+    "sobretitulo": "EL AÑO EN CIFRAS",
+    "titulo": [
+      "Tu 2026",
+      "en *cifras*"
+    ],
+    "bajada": "votos, visualizaciones, entradas y búsquedas"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "My Hero Academia",
+      "subtitulo": "FINAL SEASON",
+      "anime": {
+        "busqueda": "Boku no Hero Academia FINAL SEASON"
+      },
+      "filas": [
+        [
+          "LA CIFRA",
+          "73 millones de votos"
+        ],
+        [
+          "EL PREMIO",
+          "Anime del Año · Crunchyroll"
+        ],
+        [
+          "DÓNDE VERLA",
+          "Crunchyroll"
+        ]
+      ],
+      "comentario": "Récord de votos en los Crunchyroll Anime Awards. <b>Deku se despidió por la puerta grande.</b>",
+      "fuente": "FUENTE: CRUNCHYROLL VÍA ANN · 24/05/2026"
+    },
+    {
+      "nombre": "Steel Ball Run",
+      "subtitulo": "JOJO'S BIZARRE ADVENTURE",
+      "anime": {
+        "busqueda": "Steel Ball Run",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "LA CIFRA",
+          "8 millones de visualizaciones"
+        ],
+        [
+          "CUÁNDO",
+          "Enero-junio · Netflix"
+        ],
+        [
+          "EMPATA CON",
+          "Baki-Dou y Cosmic Princess Kaguya!"
+        ]
+      ],
+      "comentario": "Entre los éxitos de anime de Netflix en el primer semestre. <b>Sin dejar de posar.</b>",
+      "fuente": "FUENTE: NETFLIX, WHAT WE WATCHED (1.º SEMESTRE 2026)"
+    },
+    {
+      "nombre": "Los diarios de la boticaria",
+      "subtitulo": "LA PELÍCULA · MAOMAO",
+      "personaje": "Maomao",
+      "animeDelPersonaje": "Kusuriya no Hitorigoto",
+      "filas": [
+        [
+          "LA CIFRA",
+          "743.000 entradas en 3 días"
+        ],
+        [
+          "EN JAPÓN",
+          "Desde el 11 de diciembre"
+        ],
+        [
+          "EN CINES",
+          "25/3 Latam · 26/3 España"
+        ]
+      ],
+      "comentario": "Maomao ya fue mejor protagonista en los Crunchyroll Anime Awards. <b>Ahora también llena cines.</b>",
+      "fuente": "FUENTE: ESPINOF · CULTURA GEEK · CRUNCHYROLL"
+    },
+    {
+      "nombre": "Yani Neko",
+      "subtitulo": "CHAINSMOKER CAT · NETFLIX",
+      "anime": {
+        "busqueda": "Yani Neko",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "LA CIFRA",
+          "Nº 1 en búsquedas de anime"
+        ],
+        [
+          "DÓNDE",
+          "Google Japón · 2026"
+        ],
+        [
+          "DETRÁS",
+          "Nihon Sangoku y Detective Precure!"
+        ]
+      ],
+      "comentario": "Un gato que fuma ganó a las Precure. <b>Japón también tiene sus misterios.</b>",
+      "fuente": "FUENTE: GOOGLE JAPÓN VÍA ADVERTIMES · 9/12/2026"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Deku",
+      "o el gato?"
+    ],
+    "texto": "Cifras de Crunchyroll, Netflix, Google Japón y la taquilla japonesa. Guárdalo para el debate de Nochevieja."
+  },
+  "copy": "Tu 2026 en anime, en cifras: My Hero Academia, Steel Ball Run, Los diarios de la boticaria (Kusuriya no Hitorigoto) y un gato que fuma 🌙\n\n· 73 millones de votos en los Crunchyroll Anime Awards, un récord, y el Anime del Año para My Hero Academia FINAL SEASON (Crunchyroll).\n· 8 millones de visualizaciones en Netflix de enero a junio para Steel Ball Run, empatada con Baki-Dou y Cosmic Princess Kaguya!\n· 743.000 entradas en tres días para la película de Los diarios de la boticaria en Japón. Llega a los cines el 25 de marzo en Latinoamérica y el 26 en España.\n· Nº 1 en búsquedas de anime en Google Japón: Yani Neko (Chainsmoker Cat), un gato que fuma, por delante de Detective Precure!\n\nAl final el año lo ganó un gato. ¿Deku o el gato?",
+  "hashtags": "#anime2026 #kusuriyanohitorigoto #curiosidadesanime #animeespañol #cabakami",
+  "fuentes": [
+    "Crunchyroll Anime Awards 2026 (23/5/2026, Tokio): 73 millones de votos, récord; Anime del Año para My Hero Academia FINAL SEASON; mejor protagonista, Maomao: nota de prensa de Crunchyroll en Anime News Network (https://www.animenewsnetwork.com/press-release/2026-05-24/crunchyroll-reveals-2026-anime-awards-winners-in-tokyo-after-record-73-million-votes-cast-globally/.237756)",
+    "Netflix, What We Watched, primer semestre de 2026: BAKI-DOU, STEEL BALL RUN y Cosmic Princess Kaguya!, 8 millones de visualizaciones cada uno (https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026)",
+    "Película de Los diarios de la boticaria: estreno en Japón el 11/12 en 440 salas, más de 743.000 entradas y 1.100 millones de yenes en tres días; cines de España el 26/3/2027: Espinof, 18/12/2026 (https://espinof.com/anime/pelicula-the-apothecary-diaries-arrasa-cines-maomao-revienta-taquilla-su-primer-fin-semana-se-reafirma-como-uno-grandes-bombazos-2026). Argentina y Latinoamérica el 25/3/2027 (Crunchyroll Latinoamérica y Sony Pictures): Cultura Geek (https://culturageek.com.ar/los-diarios-de-la-boticaria-pelicula-argentina/)",
+    "Google Japón, ranking de búsquedas 2026 (del 1/1 al 20/11), categoría anime: 1 ヤニねこ, 2 日本三國, 3 名探偵プリキュア！: AdverTimes, 9/12/2026 (https://www.advertimes.com/20261209/article566822/). Yani Neko: Bibury Animation Studios, julio de 2026, en Netflix: Anime Corner (https://animecorner.me/db/anime/chainsmoker-cat)"
+  ],
+  "alt": "Carrusel de seis diapositivas en negro, gris humo y plata con el año 2026 del anime en cifras: My Hero Academia FINAL SEASON y sus 73 millones de votos en los Crunchyroll Anime Awards, Steel Ball Run y sus 8 millones de visualizaciones en Netflix, Maomao de Los diarios de la boticaria con las 743.000 entradas de su película y Yani Neko (Chainsmoker Cat), el anime más buscado en Google Japón, cada uno con su imagen oficial en un arco gótico."
+}
