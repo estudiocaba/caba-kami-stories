@@ -27,6 +27,10 @@ const opt = k => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
 if (!cuenta) { console.error('Uso: node src/stories/index.js <cuenta> [--semana AAAA-MM-DD] [--fecha AAAA-MM-DD]'); process.exit(1); }
 
 const { marca, dir: dirCliente } = cargarMarca(cuenta);
+if (marca.stories?.origen === 'canva') {
+  console.log(`${cuenta}: sus stories se diseñan en Canva; se preparan con src/stories/canva.js, no aquí.`);
+  process.exit(0);
+}
 const dirSemanas = path.join(dirCliente, 'stories');
 const semanas = existsSync(dirSemanas) ? readdirSync(dirSemanas).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort() : [];
 const fecha = opt('--fecha');

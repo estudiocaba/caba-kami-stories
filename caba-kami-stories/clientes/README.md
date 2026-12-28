@@ -11,6 +11,18 @@ clientes/<cuenta>/
   carruseles/<fecha>-<slug>.json   carruseles del cliente
 ```
 
+## Stories diseñadas en Canva
+
+Si el cliente quiere retocar sus stories a mano (Estética Dental SM), su `marca.json` lleva `"stories": {"origen": "canva", "canva": "<id del diseño>"}` y `stories.yml` no genera nada para él.
+
+1. Las stories se diseñan en un único diseño de Canva (una página por story).
+2. `clientes/<cuenta>/canva/<nombre>.json` dice qué página sale cada día: `{"pagina", "fecha", "hora"?, "tema"}`. Una página puede repetirse en varias fechas. Si un día tiene dos stories, las dos llevan `hora` y sus ids son `AAAA-MM-DD-1` y `-2`; si tiene una, el id es la fecha (es lo que La Mensajera anota en `aprobadas.txt`).
+3. Cuando Camila da el diseño por bueno, se exportan las páginas en JPG desde Canva a una carpeta (cada archivo con su número de página en el nombre) y se ejecuta `node src/stories/canva.js <cuenta> clientes/<cuenta>/canva/<nombre>.json <carpeta>`.
+4. Lo que deja en `out/stories/<cuenta>/` se copia a la rama `publico` en `stories/<cuenta>/`, con `semana.json` renombrado a `semana-<semana>.json` (igual que el paso «Guardar en la rama publico» de `stories.yml`).
+5. Desde ahí, todo sigue igual: Programado en Notion → La Mensajera → `publicar-stories.yml`.
+
+Las stories con `hora` solo salen desde 30 minutos antes hasta 3 horas después: una a las 17:00 necesita una pasada de `publicar-stories.yml` por la tarde, hacia las 16:57, con `cuenta` = esa cuenta (o varias separadas por comas). Lotería El Pescador ya no usa esta pasada: sus stories del plan se publican desde estudiocaba/botes-el-pescador.
+
 ## marca.json
 
 | Campo | Qué es |
