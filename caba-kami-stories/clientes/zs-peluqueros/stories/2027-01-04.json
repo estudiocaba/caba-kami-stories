@@ -39,15 +39,17 @@
       }
     },
     {
-      "plantilla": "fototexto",
-      "texto": [
-        "Dos salones, *un mismo equipo*.",
-        "Te esperamos en Las Palmas."
+      "plantilla": "portada",
+      "titulo": [
+        "Dos salones,",
+        "*un equipo*"
       ],
+      "bajada": "Te esperamos en Las Palmas de Gran Canaria.",
       "fecha": "2027-01-07",
       "foto": {
         "buscar": "hairdresser salon"
-      }
+      },
+      "cta": "Pide tu cita por teléfono"
     },
     {
       "plantilla": "tip",
