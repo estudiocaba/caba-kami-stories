@@ -1,0 +1,80 @@
+{
+  "semana": "2027-01-04",
+  "stories": [
+    {
+      "plantilla": "portada",
+      "titulo": [
+        "Año nuevo,",
+        "*cabello* nuevo"
+      ],
+      "bajada": "Empezamos 2027 con ganas en los *dos salones*.",
+      "fecha": "2027-01-04",
+      "foto": {
+        "buscar": "woman new haircut"
+      },
+      "cta": "Pide tu cita por teléfono"
+    },
+    {
+      "plantilla": "tip",
+      "titulo": "Después de las fiestas",
+      "texto": "Mascarilla nutritiva *una vez por semana*: tu cabello lo agradece.",
+      "fecha": "2027-01-05",
+      "foto": {
+        "buscar": "hair mask"
+      }
+    },
+    {
+      "plantilla": "pregunta",
+      "etiqueta": "Día de Reyes",
+      "pregunta": "¿Qué le pides a los *Reyes* para tu cabello?",
+      "opciones": [
+        "Un color nuevo",
+        "Un corte nuevo",
+        "Brillo y cuidado"
+      ],
+      "pie": "Respóndenos por mensaje",
+      "fecha": "2027-01-06",
+      "foto": {
+        "buscar": "gift box ribbon"
+      }
+    },
+    {
+      "plantilla": "fototexto",
+      "texto": [
+        "Dos salones, *un mismo equipo*.",
+        "Te esperamos en Las Palmas."
+      ],
+      "fecha": "2027-01-07",
+      "foto": {
+        "buscar": "hairdresser salon"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "titulo": "Truco de salón",
+      "texto": "Último aclarado con agua *fresquita*: más brillo y menos encrespamiento.",
+      "fecha": "2027-01-08",
+      "foto": {
+        "buscar": "woman washing hair"
+      }
+    },
+    {
+      "plantilla": "cierre",
+      "pregunta": "Tu primer cambio *del año*",
+      "texto": "Llámanos y lo hablamos.",
+      "fecha": "2027-01-09",
+      "foto": {
+        "buscar": "woman hair salon mirror"
+      }
+    },
+    {
+      "plantilla": "tip",
+      "titulo": "Domingo de cuidado",
+      "texto": "Desenreda de puntas a raíz y *sin prisa*: menos rotura.",
+      "fecha": "2027-01-10",
+      "foto": {
+        "buscar": "woman combing hair"
+      }
+    }
+  ]
+}

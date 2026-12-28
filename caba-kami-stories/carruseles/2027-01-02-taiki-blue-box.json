@@ -1,0 +1,111 @@
+{
+  "pieza": "Husbandos: Taiki Inomata, green flags certificadas (Blue Box T3 confirmada)",
+  "fecha": "2027-01-02",
+  "plantilla": "lista",
+  "pilar": "husbandos",
+  "portada": {
+    "etiqueta": "BLUE BOX · TEMPORADA 3",
+    "banda": "ALERTA HUSBANDO",
+    "sobretitulo": "SIN SPOILERS DE LA T2",
+    "titulo": [
+      "Green flags",
+      "*certificadas*"
+    ],
+    "bajada": "Taiki Inomata vuelve, y nosotras con él"
+  },
+  "portadaDe": 0,
+  "items": [
+    {
+      "nombre": "Taiki Inomata",
+      "subtitulo": "BÁDMINTON · INSTITUTO EIMEI",
+      "personaje": "Taiki Inomata",
+      "animeDelPersonaje": "Ao no Hako",
+      "filas": [
+        [
+          "GREEN FLAG",
+          "Madruga para entrenar sin quejarse"
+        ],
+        [
+          "RED FLAG",
+          "No le encontramos ninguna",
+          "vino-vivo"
+        ]
+      ],
+      "comentario": "Va temprano por el bádminton… y por ver a Chinatsu en el gimnasio. <b>Disciplina con motivo.</b>"
+    },
+    {
+      "nombre": "Chinatsu Kano",
+      "subtitulo": "BALONCESTO · UN CURSO MAYOR",
+      "personaje": "Chinatsu Kano",
+      "animeDelPersonaje": "Ao no Hako",
+      "filas": [
+        [
+          "SU META",
+          "El campeonato nacional"
+        ],
+        [
+          "SU CASA",
+          "La de Taiki, por cosas de la vida"
+        ]
+      ],
+      "comentario": "Sus padres se mudan al extranjero y ella se queda a vivir con los Inomata. <b>Convivencia: la trampa más vieja del romance.</b>"
+    },
+    {
+      "nombre": "Temporadas 1 y 2",
+      "subtitulo": "37 EPISODIOS · NETFLIX",
+      "anime": {
+        "busqueda": "Ao no Hako",
+        "anio": 2024
+      },
+      "filas": [
+        [
+          "EPISODIOS",
+          "25 + 12"
+        ],
+        [
+          "NOTA ANILIST",
+          "{nota}"
+        ]
+      ],
+      "comentario": "La temporada 2 terminó el 27 de diciembre. <b>Maratón de fin de semana largo.</b>",
+      "fuente": "FUENTE: GSM GLOBAL NEWS · ANILIST"
+    },
+    {
+      "nombre": "La temporada 3",
+      "subtitulo": "EN PRODUCCIÓN",
+      "anime": {
+        "busqueda": "Ao no Hako 2nd Season",
+        "anio": 2026
+      },
+      "filas": [
+        [
+          "ANUNCIO",
+          "27 de diciembre de 2026"
+        ],
+        [
+          "FECHA",
+          "Todavía ninguna",
+          "vino-vivo"
+        ]
+      ],
+      "comentario": "Dos voces nuevas del club de bádminton: Yusuke Kobayashi y Konomi Kohara. <b>Ya estamos haciendo hueco.</b>",
+      "fuente": "FUENTE: ANIME CORNER · GSM GLOBAL NEWS"
+    }
+  ],
+  "cierre": {
+    "pregunta": [
+      "¿Team Taiki",
+      "o team *Chinatsu*?"
+    ],
+    "texto": "Ponte al día en Netflix antes de que la temporada 3 tenga fecha. Hay tiempo."
+  },
+  "copy": "Blue Box (Ao no Hako) tendrá temporada 3, y Taiki Inomata sigue siendo el novio que todas merecemos 🏸\n\nSe anunció el 27 de diciembre, el mismo día del último capítulo de la temporada 2 (el 37). Todavía sin fecha. Llegan dos voces nuevas del club de bádminton: Yusuke Kobayashi como Haruto Yusa y Konomi Kohara como Akari Hyodo.\n\nRepaso sin spoilers: Taiki madruga para entrenar bádminton y, de paso, ver a Chinatsu en el gimnasio. Ella juega al baloncesto, va un curso por delante y, por cosas de la vida, acaba viviendo en casa de los Inomata.\n\nLas dos temporadas, 37 episodios, están en Netflix en España y Latinoamérica. El manga terminó en julio de 2026 con 28 tomos.\n\n¿Team Taiki o team Chinatsu?",
+  "hashtags": "#aonohako #bluebox #husbando #animeespañol #cabakami",
+  "fuentes": [
+    "Temporada 3 anunciada el 27/12/2026, tras el episodio 37, en producción y sin fecha; Yusuke Kobayashi (Haruto Yusa) y Konomi Kohara (Akari Hyodo): Anime Corner (27/12/2026) y GSM Global News (27/12/2026)",
+    "Temporada 1, 25 episodios (octubre de 2024 a marzo de 2025); temporada 2, 12 episodios (4/10 a 27/12/2026) en TBS y Netflix; manga de Kouji Miura terminado en julio de 2026 con 28 tomos: GSM Global News",
+    "Argumento: Wikipedia (Blue Box)",
+    "Nota y fotos: AniList"
+  ],
+  "alt": "Carrusel de seis diapositivas en negro, gris humo y vino sobre Blue Box (Ao no Hako): Taiki Inomata y sus green flags, Chinatsu Kano en un arco gótico, la ficha de las temporadas 1 y 2 en Netflix y el anuncio de la temporada 3, todavía sin fecha."
+}

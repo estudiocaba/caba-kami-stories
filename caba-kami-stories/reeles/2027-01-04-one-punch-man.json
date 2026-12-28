@@ -1,0 +1,163 @@
+{
+  "pieza": "Explicativo: ¿qué le pasó a One Punch Man?",
+  "fecha": "2027-01-04",
+  "plantilla": "explicativo",
+  "musica": "caldero",
+  "narradora": "VIDENTE",
+  "voz": {
+    "motor": "edge",
+    "voz": "es-MX-DaliaNeural",
+    "velocidad": "+14%",
+    "tono": "+2Hz"
+  },
+  "pronunciacion": {
+    "One PNG Man": "uan pe ene ge man",
+    "One Punch Man": "uan panch man",
+    "Madhouse": "mádjaus",
+    "J.C. Staff": "yei si staf"
+  },
+  "tema": "ONE PUNCH MAN",
+  "etiqueta": "GRIMORIO Nº 06",
+  "titulo": [
+    "¿Qué le pasó a *Saitama*?"
+  ],
+  "intro": {
+    "voz": "¿Por qué One Punch Man ya no se ve como en 2015?",
+    "fotos": [
+      "opm1",
+      "opm2",
+      "opm3",
+      "mob"
+    ],
+    "onomatopeya": "ゴゴゴ",
+    "brujas": [
+      {
+        "id": "vidente",
+        "poses": [
+          "varita",
+          "enfado"
+        ]
+      }
+    ]
+  },
+  "fotos": {
+    "opm1": {
+      "anime": {
+        "busqueda": "One Punch Man",
+        "anio": 2015
+      }
+    },
+    "opm2": {
+      "anime": {
+        "busqueda": "One Punch Man 2",
+        "anio": 2019
+      }
+    },
+    "opm3": {
+      "anime": {
+        "busqueda": "One Punch Man 3",
+        "anio": 2025
+      }
+    },
+    "mob": {
+      "anime": {
+        "busqueda": "Mob Psycho 100",
+        "anio": 2016
+      }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "2015: *Madhouse*",
+      "objeto": {
+        "tipo": "estudio",
+        "letrero": "MADHOUSE"
+      },
+      "onomatopeya": "ドン！",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        },
+        {
+          "id": "mensajera",
+          "poses": [
+            "sorpresa",
+            "celebra"
+          ]
+        }
+      ],
+      "dato": "Temporada *1*",
+      "voz": "En 2015 la animó Madhouse: cada puñetazo parecía una película."
+    },
+    {
+      "titulo": "El *cambio*",
+      "objeto": {
+        "tipo": "tele",
+        "pantalla": "J.C. STAFF · T2"
+      },
+      "foto": "opm2",
+      "onomatopeya": "ガーン",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "pensar",
+            "encoge"
+          ]
+        },
+        {
+          "id": "cronista",
+          "poses": [
+            "parado",
+            "sorpresa"
+          ]
+        }
+      ],
+      "dato": "Otro *estudio*",
+      "voz": "Desde la temporada dos la anima J.C. Staff, con otro director. Y se nota."
+    },
+    {
+      "titulo": "One *PNG* Man",
+      "objeto": {
+        "tipo": "reloj",
+        "texto": "PLANO QUIETO"
+      },
+      "onomatopeya": "シーン",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "enfado"
+          ]
+        },
+        {
+          "id": "escriba",
+          "poses": [
+            "triste",
+            "llora"
+          ]
+        }
+      ],
+      "dato": "One *PNG* Man",
+      "voz": "La temporada tres abusó de planos quietos. Los fans la llamaron One PNG Man."
+    }
+  ],
+  "cierre": {
+    "etiqueta": "VUELVE EL 9 DE ENERO",
+    "pregunta": [
+      "¿Otra oportunidad",
+      "o *el manga*?"
+    ],
+    "cta": "SÍGUEME: VIENE EL GRIMORIO Nº 07",
+    "voz": "¿Le das otra oportunidad? Sígueme, que viene otro grimorio."
+  },
+  "copy": "¿Por qué One Punch Man ya no se ve como en 2015? Spoiler: cambió de estudio.\n\nLa temporada 1 de One Punch Man (2015) la animó Madhouse, y cada puñetazo de Saitama parecía una película. Desde la temporada 2 la hace J.C. Staff, con otro director al frente.\n\nLa temporada 3 (octubre a diciembre de 2025) se llevó críticas por abusar de paneos sobre dibujos quietos, y los fans la rebautizaron «One PNG Man». Su director, Shinpei Nagai, llegó a cerrar sus redes por el acoso. Criticar la animación, sí. Acosar a una persona, no.\n\nLa segunda parte de la temporada 3 se estrena en Japón el 9 de enero de 2027, con opening de JAM Project. En España y Latinoamérica, en Crunchyroll.\n\n¿Le das otra oportunidad o te quedas con el manga?\n\nSígueme: viene el grimorio Nº 07.",
+  "hashtags": "#onepunchman #saitama #curiosidadesanime #animeespañol #cabakami",
+  "fuentes": "Temporada 1 de Madhouse (2015), J.C. Staff desde la temporada 2, temporada 3 parte 1 del 12/10 al 29/12/2025 en TV Tokyo con Shinpei Nagai de director, críticas por planos estáticos, apodos «One PNG Man» y «One-Frame Man» y redes cerradas por acoso: Wikipedia (One-Punch Man season 3), que cita a Polygon (22/10/2025), Soapcentral (25/10/2025) y GamesRadar+ (19/11/2025). Parte 2 el 9/1/2027 en Japón, opening «Never Done» de JAM Project, Crunchyroll: Anime TV JP y Anime News Network (10/10/2026). Crunchyroll en Europa: Wikipedia; en Latinoamérica: LevelUp.",
+  "alt": "Reel en pixel art: brujitas de anime en una torre con un caldero explican qué le pasó a la animación de One Punch Man. Un espejo mágico pasa portadas de las tres temporadas de One Punch Man y de Mob Psycho 100; luego la Vidente conjura el estudio Madhouse de 2015, una tele con la temporada 2 de J.C. Staff y un reloj de arena con el plano quieto de la temporada 3. Subtítulos grandes acompañan la voz."
+}

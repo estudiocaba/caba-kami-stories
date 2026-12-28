@@ -1,0 +1,115 @@
+{
+  "pieza": "Entrega: Marriagetoxin, ponte al día antes de la T2",
+  "fecha": "2027-01-06",
+  "plantilla": "entrega",
+  "numero": "04",
+  "anime": {
+    "busqueda": "Marriagetoxin",
+    "anio": 2026
+  },
+  "imagenes": {
+    "portada": {
+      "de": "portada"
+    },
+    "prota": {
+      "personaje": "Mei Kinosaki"
+    },
+    "husbando": {
+      "personaje": "Hikaru Gero"
+    }
+  },
+  "portada": {
+    "kanji": "毒",
+    "romaji": "MARRIAGETOXIN",
+    "titulo": [
+      "Marriage",
+      "*toxin*"
+    ],
+    "bajada": "un asesino experto en venenos que no sabe hablar con una mujer"
+  },
+  "ficha": {
+    "cifraArriba": "PARA LLEGAR A LA T2",
+    "cifra": "{horas}",
+    "cifraUnidad": "HORAS",
+    "cifraAbajo": [
+      "TEMPORADA 1 = {episodios} EPISODIOS",
+      "ABRIL A JUNIO DE 2026"
+    ],
+    "filas": [
+      [
+        "ESTUDIO",
+        "{estudio}"
+      ],
+      [
+        "MANGA",
+        "Jomyaku y Mizuki Yoda · Shonen Jump+"
+      ],
+      [
+        "NOTA ANILIST",
+        "{nota}"
+      ],
+      [
+        "TEMPORADA 2",
+        "Desde el 5 de enero"
+      ],
+      [
+        "DÓNDE VERLA",
+        "Crunchyroll"
+      ]
+    ],
+    "frase": "Comedia romántica con un asesino que sabe envenenar a cualquiera, pero no sabe pedir una cita. <b>Prioridades.</b>",
+    "fuente": "FUENTES: ANILIST · WIKIPEDIA · CRUNCHYROLL"
+  },
+  "deQueVa": {
+    "kanji": "婚",
+    "etiquetaProta": "SU COACH · MEI KINOSAKI",
+    "parrafo": "Hikaru Gero es un asesino del clan de los venenos. Si no se casa y deja heredero, el clan se lo va a exigir a su hermana pequeña.",
+    "remate": "<b>Su plan: pedirle ayuda a su objetivo.</b> Kinosaki, un estafador matrimonial que se viste de mujer, acepta enseñarle a ligar."
+  },
+  "porQue": {
+    "items": [
+      "Un asesino de élite que, delante de una chica, se queda en blanco. <b>Su enemigo final es una cita.</b>",
+      "Kinosaki: estafador, maestro del disfraz y el coach de citas que nadie pidió. <b>Roba cada escena.</b>",
+      "La temporada 2 arrancó el <b>5 de enero</b>, con opening de muque y Eve («Love Promotion»)."
+    ],
+    "fuente": "FUENTE (03): YOMIMONO · FINAL WEAPON"
+  },
+  "husbando": {
+    "nombre": "Hikaru Gero",
+    "bajada": "letal con un veneno, inútil con un «hola»",
+    "filas": [
+      [
+        "OFICIO",
+        "Asesino del clan de los venenos"
+      ],
+      [
+        "NIVEL DE GUAPURA",
+        "Tóxico (en el buen sentido)",
+        "vino-vivo"
+      ],
+      [
+        "GREEN FLAG",
+        "Todo esto lo hace por su hermana"
+      ],
+      [
+        "RED FLAG",
+        "Cero experiencia con mujeres"
+      ],
+      [
+        "SU PROFESOR DE CITAS",
+        "Un estafador. Literal."
+      ]
+    ]
+  },
+  "cierre": {
+    "pregunta": [
+      "¿Team Gero",
+      "o team *Kinosaki*?"
+    ],
+    "texto": "La temporada 2 ya empezó en Crunchyroll: en {horas} horas estás al día."
+  },
+  "copy": "Entrega Nº 04: Marriagetoxin, con la temporada 2 ya en Crunchyroll 🧪\n\nHikaru Gero es un asesino del clan de los venenos que no sabe hablar con una mujer. Si no se casa y deja heredero, el clan se lo va a exigir a su hermana pequeña. Su plan: pedirle ayuda a su objetivo, Kinosaki, un estafador matrimonial que se viste de mujer y acepta hacerle de coach de citas.\n\nLa temporada 1 son 13 episodios de Bones Film, emitidos de abril a junio de 2026. La temporada 2 arrancó el 5 de enero, con opening de muque y Eve. Las dos, en Crunchyroll en España y Latinoamérica.\n\n¿Team Gero o team Kinosaki?",
+  "hashtags": "#marriagetoxin #hikarugero #animeespañol #animelatino #cabakami",
+  "fuentes": "Argumento, temporada 1 (Bones Film, dirección de Motonobu Hori, 13 episodios del 7/4 al 30/6/2026) y Crunchyroll: Wikipedia (Marriagetoxin). Temporada 2 el 5/1/2027, opening «Love Promotion (feat. Eve)» de muque y ending «Gel» de NAQT VANE: Yomimono y Final Weapon (1/12/2026). Temporada 2 en Crunchyroll: Noisy Pixel (15/12/2026) y LevelUp. Nota, estudio, episodios y horas: AniList.",
+  "alt": "Carrusel de seis diapositivas en negro, gris humo y vino sobre Marriagetoxin: portada con el póster oficial en un arco gótico, ficha técnica con las horas para ponerse al día antes de la temporada 2 en Crunchyroll, de qué va con Mei Kinosaki, tres motivos para verla, ficha de husbando de Hikaru Gero y la pregunta final ¿Team Gero o team Kinosaki?"
+}

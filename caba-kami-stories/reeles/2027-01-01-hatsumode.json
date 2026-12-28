@@ -1,0 +1,163 @@
+{
+  "pieza": "Explicativo: ¿qué es el hatsumode y por qué en el anime todos van al templo en Año Nuevo?",
+  "fecha": "2027-01-01",
+  "plantilla": "explicativo",
+  "musica": "hechizo",
+  "narradora": "VIDENTE",
+  "voz": {
+    "motor": "edge",
+    "voz": "es-MX-DaliaNeural",
+    "velocidad": "+14%",
+    "tono": "+2Hz"
+  },
+  "pronunciacion": {
+    "hatsumode": "jatsumóde",
+    "omikuji": "omikúyi",
+    "Meiji Jingu": "méiyi yíngu"
+  },
+  "tema": "AÑO NUEVO",
+  "etiqueta": "GRIMORIO Nº 05",
+  "titulo": [
+    "¿Qué es el *hatsumode*?"
+  ],
+  "intro": {
+    "voz": "¿Por qué en Año Nuevo todo el anime va al templo?",
+    "fotos": [
+      "hyouka",
+      "tenshi",
+      "deaimon"
+    ],
+    "onomatopeya": "キラッ",
+    "brujas": [
+      {
+        "id": "vidente",
+        "poses": [
+          "varita",
+          "pensar"
+        ]
+      }
+    ]
+  },
+  "fotos": {
+    "hyouka": {
+      "anime": {
+        "busqueda": "Hyouka",
+        "anio": 2012
+      }
+    },
+    "tenshi": {
+      "anime": {
+        "busqueda": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+        "anio": 2023
+      }
+    },
+    "deaimon": {
+      "anime": {
+        "busqueda": "Deaimon",
+        "anio": 2022
+      }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "El *hatsumode*",
+      "objeto": {
+        "tipo": "tele",
+        "pantalla": "1 DE ENERO"
+      },
+      "foto": "tenshi",
+      "onomatopeya": "ドン！",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        }
+      ],
+      "dato": "1.ª visita *del año*",
+      "voz": "Se llama hatsumode: la primera visita del año a un santuario o templo."
+    },
+    {
+      "titulo": "El *omikuji*",
+      "objeto": {
+        "tipo": "ranking",
+        "titulo": "OMIKUJI",
+        "filas": [
+          {
+            "texto": "DAIKICHI · GRAN SUERTE",
+            "largo": 1,
+            "destacado": true
+          },
+          {
+            "texto": "KICHI · SUERTE",
+            "largo": 0.65
+          },
+          {
+            "texto": "KYO · MALA SUERTE",
+            "largo": 0.35
+          }
+        ]
+      },
+      "onomatopeya": "ジャーン",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "senala"
+          ]
+        },
+        {
+          "id": "mensajera",
+          "poses": [
+            "sorpresa",
+            "celebra"
+          ]
+        }
+      ],
+      "dato": "Tu suerte *en papel*",
+      "voz": "Rezas, compras un amuleto y sacas el omikuji: tu suerte en un papel."
+    },
+    {
+      "titulo": "Meiji *Jingu*",
+      "objeto": {
+        "tipo": "estudio",
+        "letrero": "MEIJI JINGU"
+      },
+      "onomatopeya": "ゴゴゴ",
+      "brujas": [
+        {
+          "id": "vidente",
+          "poses": [
+            "varita",
+            "encoge"
+          ]
+        },
+        {
+          "id": "cronista",
+          "poses": [
+            "sorpresa",
+            "llora"
+          ]
+        }
+      ],
+      "dato": "*3 millones*",
+      "voz": "Solo el Meiji Jingu recibe unos tres millones de personas. Cola incluida."
+    }
+  ],
+  "cierre": {
+    "etiqueta": "¿GRAN SUERTE O MALA?",
+    "pregunta": [
+      "¿Te atreves con",
+      "el *omikuji*?"
+    ],
+    "cta": "SÍGUEME: VIENE EL GRIMORIO Nº 06",
+    "voz": "¿Te atreves con el omikuji? Sígueme, que viene otro grimorio."
+  },
+  "copy": "¿Por qué en el anime todos van al templo en Año Nuevo? Tiene nombre: hatsumode (初詣) ⛩️\n\nEl hatsumode es la primera visita del año a un santuario sintoísta o a un templo budista. Casi todo Japón la hace entre el 1 y el 3 de enero.\n\nSe reza por el año, se compra un amuleto nuevo (omamori) y se saca el omikuji: tu suerte del año escrita en un papel. Si sale mala, se deja atada en el santuario. Problema resuelto.\n\nSolo el Meiji Jingu, en Tokio, recibe unos tres millones de personas por hatsumode. Con su cola correspondiente.\n\nEn el anime lo vas a ver en Hyouka, en The Angel Next Door Spoils Me Rotten (Otonari no Tenshi-sama, capítulo 5) o en Deaimon (capítulo 10).\n\n¿Te atreves con el omikuji o prefieres no saber?\n\nSígueme: viene el grimorio Nº 06.",
+  "hashtags": "#hatsumode #añonuevoenjapon #curiosidadesanime #animeespañol #cabakami",
+  "fuentes": "Hatsumode, primera visita del año a un santuario o templo, en los primeros días de enero; omamori: JNTO (japan.travel, guía de Año Nuevo). Meiji Jingu, unos 3 millones de visitantes de hatsumode: JNTO; 3,2 millones en los tres primeros días de 2010: Wikipedia (Hatsumōde); «varios millones» del 31/12 al 3/1: Go Tokyo. Omikuji y omamori, y atar la mala suerte en el santuario: Wikipedia (Hatsumōde). Ejemplos en anime: Hyouka (MyAnimeList, lista «Japanese New Year Traditions in Anime»), Otonari no Tenshi-sama, cap. 5 «Hatsumode with the Angel» (TVmaze), Deaimon, cap. 10 (TheTVDB).",
+  "alt": "Reel en pixel art: brujitas de anime en una torre con un caldero explican qué es el hatsumode, la primera visita del año a un santuario en Japón. Un espejo mágico pasa portadas de Hyouka, The Angel Next Door Spoils Me Rotten y Deaimon; luego la Vidente conjura una tele con el 1 de enero, un omikuji con gran suerte, suerte y mala suerte, y el santuario Meiji Jingu con sus tres millones de visitantes. Subtítulos grandes acompañan la voz."
+}
