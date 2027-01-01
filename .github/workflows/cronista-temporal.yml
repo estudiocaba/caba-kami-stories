@@ -1,0 +1,23 @@
+name: Cronista (temporal, estadísticas del mes)
+
+# TEMPORAL: lo crea La Cronista para leer las estadísticas de @caba.kami y se borra al terminar.
+# Solo lee. El resultado sale cifrado en el log.
+on:
+  push:
+    branches: [cronista-temporal-2027-01]
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: caba-kami-stories
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --omit=dev --no-audit --no-fund
+      - run: node src/cronista-ig.js
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
