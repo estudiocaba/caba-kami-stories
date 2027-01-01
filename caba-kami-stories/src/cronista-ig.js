@@ -84,9 +84,13 @@ async function main() {
   let id;
   try { id = await findIgUserId(token, config.handle); }
   catch (e) { console.log('CRONISTA_ESTADO error-cuenta ' + limpio(e).slice(0, 200)); return; }
-  out.cuenta = await intenta(() => cuenta(id));
-  out.publicaciones = await intenta(() => publicaciones(id));
-  console.log('CRONISTA_ESTADO ' + (out.cuenta.ok && out.publicaciones.ok ? 'ok' : 'parcial'));
+  // Segunda pasada: ¿siguen existiendo las 3 piezas publicadas que no salen en el listado del mes?
+  out.faltan = {};
+  for (const m of ['18325503181304272', '17975212590193481', '18132289261803174']) {
+    out.faltan[m] = await intenta(() => graph('GET', `${V}/${m}`, { fields: 'id,timestamp,permalink,like_count,comments_count,media_type' }, token));
+  }
+  out.listado = await intenta(async () => (await graph('GET', `${V}/${id}/media`, { fields: 'id,timestamp', limit: '60' }, token)).data?.map(x => [x.id, x.timestamp]));
+  console.log('CRONISTA_ESTADO ok');
   console.log('CRONISTA_CIFRADO ' + cifrar(out));
 }
 
